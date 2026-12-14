@@ -1,15 +1,15 @@
 {
   "repo": "/Users/peter/silenus/autoTube/BigRiverAllStars13Dec26",
-  "generated_at": "2026-12-14T22:37:40+1100",
-  "expected_count": 37,
-  "verified_count": 37,
+  "generated_at": "2026-12-14T23:57:27+1100",
+  "expected_count": 44,
+  "verified_count": 44,
   "decode_checked_count": 14,
   "decode_passed_count": 14,
-  "total_input_bytes": 15637188440,
-  "total_output_bytes": 1869838360,
-  "total_input_gb": 15.637,
-  "total_output_gb": 1.87,
-  "compression_ratio": 8.36,
+  "total_input_bytes": 23561305567,
+  "total_output_bytes": 2768336288,
+  "total_input_gb": 23.561,
+  "total_output_gb": 2.768,
+  "compression_ratio": 8.51,
   "by_kind": {
     "highlight": {
       "count": 4,
@@ -22,9 +22,9 @@
       "dst_gb": 0.177
     },
     "track": {
-      "count": 13,
-      "src_gb": 13.291,
-      "dst_gb": 1.53
+      "count": 20,
+      "src_gb": 21.214,
+      "dst_gb": 2.429
     }
   },
   "ALL_PASSED": true,
@@ -33,28 +33,28 @@
       "file": "concert_edit/deliverables/web_1080p/The_Big_River_All_Stars_Dangar_Island_Bowlo_13Dec2026_Highlight_120s_1080p_web.mp4",
       "returncode": 0,
       "stderr": "",
-      "elapsed_sec": 1.46,
+      "elapsed_sec": 1.4,
       "passed": true
     },
     {
       "file": "concert_edit/deliverables/web_1080p/The_Big_River_All_Stars_Dangar_Island_Bowlo_13Dec2026_Highlight_30s_1080p_web.mp4",
       "returncode": 0,
       "stderr": "",
-      "elapsed_sec": 0.35,
+      "elapsed_sec": 0.36,
       "passed": true
     },
     {
       "file": "concert_edit/deliverables/web_1080p/The_Big_River_All_Stars_Dangar_Island_Bowlo_13Dec2026_Highlight_60s_1080p_web.mp4",
       "returncode": 0,
       "stderr": "",
-      "elapsed_sec": 0.75,
+      "elapsed_sec": 0.76,
       "passed": true
     },
     {
       "file": "concert_edit/deliverables/web_1080p/The_Big_River_All_Stars_Dangar_Island_Bowlo_13Dec2026_Highlight_90s_1080p_web.mp4",
       "returncode": 0,
       "stderr": "",
-      "elapsed_sec": 1.05,
+      "elapsed_sec": 0.99,
       "passed": true
     },
     {
@@ -68,14 +68,14 @@
       "file": "concert_edit/deliverables/web_1080p/shorts/09_applause_set2_1631_web.mp4",
       "returncode": 0,
       "stderr": "",
-      "elapsed_sec": 0.22,
+      "elapsed_sec": 0.24,
       "passed": true
     },
     {
       "file": "concert_edit/deliverables/web_1080p/shorts/11_steve_drums_guitar_vocals_set2_2135_web.mp4",
       "returncode": 0,
       "stderr": "",
-      "elapsed_sec": 0.21,
+      "elapsed_sec": 0.23,
       "passed": true
     },
     {
@@ -89,42 +89,42 @@
       "file": "concert_edit/deliverables/web_1080p/shorts/18_pete_keys_vocals_set2_3176_web.mp4",
       "returncode": 0,
       "stderr": "",
-      "elapsed_sec": 0.21,
+      "elapsed_sec": 0.23,
       "passed": true
     },
     {
-      "file": "concert_edit/deliverables/web_1080p/tracks/04_Set1_Whiskey_River_1080p_web.mp4",
+      "file": "concert_edit/deliverables/web_1080p/tracks/03_Set1_Lost_Highway_1080p_web.mp4",
       "returncode": 0,
       "stderr": "",
-      "elapsed_sec": 3.25,
-      "passed": true
-    },
-    {
-      "file": "concert_edit/deliverables/web_1080p/tracks/08_Set1_Hound_Dog_1080p_web.mp4",
-      "returncode": 0,
-      "stderr": "",
-      "elapsed_sec": 2.79,
+      "elapsed_sec": 3.24,
       "passed": true
     },
     {
       "file": "concert_edit/deliverables/web_1080p/tracks/09_Set1_Miller_Jack_Mad_Dog_1080p_web.mp4",
       "returncode": 0,
       "stderr": "",
-      "elapsed_sec": 1.64,
+      "elapsed_sec": 1.62,
       "passed": true
     },
     {
-      "file": "concert_edit/deliverables/web_1080p/tracks/12_Set1_Less_Honkin_More_Tonkin_1080p_web.mp4",
-      "returncode": 0,
-      "stderr": "",
-      "elapsed_sec": 2.12,
-      "passed": true
-    },
-    {
-      "file": "concert_edit/deliverables/web_1080p/tracks/13_Set1_Cold_Cold_Heart_1080p_web.mp4",
+      "file": "concert_edit/deliverables/web_1080p/tracks/10_Set1_The_Shape_Im_In_1080p_web.mp4",
       "returncode": 0,
       "stderr": "",
       "elapsed_sec": 2.55,
+      "passed": true
+    },
+    {
+      "file": "concert_edit/deliverables/web_1080p/tracks/11_Set1_Lovesick_Blues_1080p_web.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "elapsed_sec": 2.35,
+      "passed": true
+    },
+    {
+      "file": "concert_edit/deliverables/web_1080p/tracks/14_Set2_If_Youre_a_Viper_1080p_web.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "elapsed_sec": 2.91,
       "passed": true
     }
   ],
@@ -1290,6 +1290,230 @@
       "duration_sec": 225.5,
       "duration_diff_sec": 0.0,
       "bitrate_mbps": 4.02,
+      "resolution": "1920x1080",
+      "chapters_src": 0,
+      "chapters_dst": 0,
+      "atoms": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ],
+      "checks": {
+        "codec_h264": true,
+        "tag_avc1": true,
+        "pix_fmt_yuv420p": true,
+        "resolution_ok": true,
+        "audio_aac": true,
+        "audio_48k": true,
+        "audio_stereo": true,
+        "duration_within_0_5s": true,
+        "faststart": true,
+        "chapters_match": true
+      },
+      "passed": true
+    },
+    {
+      "source": "concert_edit/deliverables/tracks/14_Set2_If_Youre_a_Viper.mp4",
+      "output": "concert_edit/deliverables/web_1080p/tracks/14_Set2_If_Youre_a_Viper_1080p_web.mp4",
+      "kind": "track",
+      "src_bytes": 1154338944,
+      "dst_bytes": 120583050,
+      "duration_sec": 262.0,
+      "duration_diff_sec": 0.0,
+      "bitrate_mbps": 3.68,
+      "resolution": "1920x1080",
+      "chapters_src": 0,
+      "chapters_dst": 0,
+      "atoms": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ],
+      "checks": {
+        "codec_h264": true,
+        "tag_avc1": true,
+        "pix_fmt_yuv420p": true,
+        "resolution_ok": true,
+        "audio_aac": true,
+        "audio_48k": true,
+        "audio_stereo": true,
+        "duration_within_0_5s": true,
+        "faststart": true,
+        "chapters_match": true
+      },
+      "passed": true
+    },
+    {
+      "source": "concert_edit/deliverables/tracks/15_Set2_The_Night_Rider.mp4",
+      "output": "concert_edit/deliverables/web_1080p/tracks/15_Set2_The_Night_Rider_1080p_web.mp4",
+      "kind": "track",
+      "src_bytes": 786320681,
+      "dst_bytes": 90195383,
+      "duration_sec": 178.0,
+      "duration_diff_sec": 0.0,
+      "bitrate_mbps": 4.05,
+      "resolution": "1920x1080",
+      "chapters_src": 0,
+      "chapters_dst": 0,
+      "atoms": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ],
+      "checks": {
+        "codec_h264": true,
+        "tag_avc1": true,
+        "pix_fmt_yuv420p": true,
+        "resolution_ok": true,
+        "audio_aac": true,
+        "audio_48k": true,
+        "audio_stereo": true,
+        "duration_within_0_5s": true,
+        "faststart": true,
+        "chapters_match": true
+      },
+      "passed": true
+    },
+    {
+      "source": "concert_edit/deliverables/tracks/16_Set2_Up_on_Cripple_Creek.mp4",
+      "output": "concert_edit/deliverables/web_1080p/tracks/16_Set2_Up_on_Cripple_Creek_1080p_web.mp4",
+      "kind": "track",
+      "src_bytes": 1444092258,
+      "dst_bytes": 167118503,
+      "duration_sec": 327.0,
+      "duration_diff_sec": 0.0,
+      "bitrate_mbps": 4.09,
+      "resolution": "1920x1080",
+      "chapters_src": 0,
+      "chapters_dst": 0,
+      "atoms": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ],
+      "checks": {
+        "codec_h264": true,
+        "tag_avc1": true,
+        "pix_fmt_yuv420p": true,
+        "resolution_ok": true,
+        "audio_aac": true,
+        "audio_48k": true,
+        "audio_stereo": true,
+        "duration_within_0_5s": true,
+        "faststart": true,
+        "chapters_match": true
+      },
+      "passed": true
+    },
+    {
+      "source": "concert_edit/deliverables/tracks/17_Set2_Jockey_Full_of_Bourbon.mp4",
+      "output": "concert_edit/deliverables/web_1080p/tracks/17_Set2_Jockey_Full_of_Bourbon_1080p_web.mp4",
+      "kind": "track",
+      "src_bytes": 1194369758,
+      "dst_bytes": 143145702,
+      "duration_sec": 270.5,
+      "duration_diff_sec": 0.0,
+      "bitrate_mbps": 4.23,
+      "resolution": "1920x1080",
+      "chapters_src": 0,
+      "chapters_dst": 0,
+      "atoms": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ],
+      "checks": {
+        "codec_h264": true,
+        "tag_avc1": true,
+        "pix_fmt_yuv420p": true,
+        "resolution_ok": true,
+        "audio_aac": true,
+        "audio_48k": true,
+        "audio_stereo": true,
+        "duration_within_0_5s": true,
+        "faststart": true,
+        "chapters_match": true
+      },
+      "passed": true
+    },
+    {
+      "source": "concert_edit/deliverables/tracks/18_Set2_Pistol_Packin_Mama.mp4",
+      "output": "concert_edit/deliverables/web_1080p/tracks/18_Set2_Pistol_Packin_Mama_1080p_web.mp4",
+      "kind": "track",
+      "src_bytes": 887362114,
+      "dst_bytes": 94619855,
+      "duration_sec": 201.0,
+      "duration_diff_sec": 0.0,
+      "bitrate_mbps": 3.77,
+      "resolution": "1920x1080",
+      "chapters_src": 0,
+      "chapters_dst": 0,
+      "atoms": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ],
+      "checks": {
+        "codec_h264": true,
+        "tag_avc1": true,
+        "pix_fmt_yuv420p": true,
+        "resolution_ok": true,
+        "audio_aac": true,
+        "audio_48k": true,
+        "audio_stereo": true,
+        "duration_within_0_5s": true,
+        "faststart": true,
+        "chapters_match": true
+      },
+      "passed": true
+    },
+    {
+      "source": "concert_edit/deliverables/tracks/19_Set2_Such_a_Night.mp4",
+      "output": "concert_edit/deliverables/web_1080p/tracks/19_Set2_Such_a_Night_1080p_web.mp4",
+      "kind": "track",
+      "src_bytes": 1258913420,
+      "dst_bytes": 141822923,
+      "duration_sec": 285.0,
+      "duration_diff_sec": 0.0,
+      "bitrate_mbps": 3.98,
+      "resolution": "1920x1080",
+      "chapters_src": 0,
+      "chapters_dst": 0,
+      "atoms": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ],
+      "checks": {
+        "codec_h264": true,
+        "tag_avc1": true,
+        "pix_fmt_yuv420p": true,
+        "resolution_ok": true,
+        "audio_aac": true,
+        "audio_48k": true,
+        "audio_stereo": true,
+        "duration_within_0_5s": true,
+        "faststart": true,
+        "chapters_match": true
+      },
+      "passed": true
+    },
+    {
+      "source": "concert_edit/deliverables/tracks/20_Set2_Show_Me_the_Way_to_Go_Home.mp4",
+      "output": "concert_edit/deliverables/web_1080p/tracks/20_Set2_Show_Me_the_Way_to_Go_Home_1080p_web.mp4",
+      "kind": "track",
+      "src_bytes": 1198719952,
+      "dst_bytes": 141012512,
+      "duration_sec": 271.5,
+      "duration_diff_sec": 0.0,
+      "bitrate_mbps": 4.16,
       "resolution": "1920x1080",
       "chapters_src": 0,
       "chapters_dst": 0,
