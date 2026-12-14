@@ -1,0 +1,565 @@
+band_name: The Big River All Stars
+tracks:
+- global_index: 1
+  set: set1
+  track_num: 1
+  title: Set 1 · Tune 1
+  music_start: 41.0
+  music_end: 450.5
+  clip_start: 39.5
+  clip_end: 470.0
+  mood: ballad
+  banter_before: The Big River All Stars, The Dangar Island Bowlo, Dangar Island, Steve, Pete, Alex,brahim, The
+    Dangar Island Bowlo, Washington, DC.
+- global_index: 2
+  set: set1
+  track_num: 2
+  title: Set 1 · Tune 2 (Johnny Burnette)
+  music_start: 526.0
+  music_end: 670.0
+  clip_start: 524.5
+  clip_end: 689.5
+  mood: upbeat
+  banter_before: The Big River All Stars, The Dangar Island Bowlo, Dangar Island, Steve, Pete, Alex,brahim, The
+    Dangar Island Bowlo, Washington, DC.
+- global_index: 3
+  set: set1
+  track_num: 3
+  title: Lost Highway
+  music_start: 711.0
+  music_end: 973.0
+  clip_start: 709.5
+  clip_end: 992.5
+  mood: medium_swing
+  banter_before: ''
+- global_index: 4
+  set: set1
+  track_num: 4
+  title: Whiskey River
+  music_start: 1000.0
+  music_end: 1261.0
+  clip_start: 998.5
+  clip_end: 1280.5
+  mood: upbeat
+  banter_before: ''
+- global_index: 5
+  set: set1
+  track_num: 5
+  title: Tulsa (Dangar Island Version)
+  music_start: 1325.0
+  music_end: 1553.0
+  clip_start: 1323.5
+  clip_end: 1572.5
+  mood: medium_swing
+  banter_before: But we've changed all the lyrics around, that's going to be the hardest thing for me. It's actually
+    a song called Tulsa by The Great Wayne Hancock. We might play a few more songs with him. But of course we don't
+    live here, we don't live in Tulsa, here we live in Dengar. So we've changed all the lyrics to Dengar-related
+    things. And in the chorus, we're going to have to spell Dengar. Can everyone sp
+- global_index: 6
+  set: set1
+  track_num: 6
+  title: Shotgun Boogie
+  music_start: 1597.0
+  music_end: 1777.0
+  clip_start: 1595.5
+  clip_end: 1796.5
+  mood: medium_swing
+  banter_before: I'm going to do one of my celebrated songs about fire. But they are songs that we do about...
+- global_index: 7
+  set: set1
+  track_num: 7
+  title: Ophelia
+  music_start: 1817.0
+  music_end: 2045.0
+  clip_start: 1815.5
+  clip_end: 2064.5
+  mood: upbeat
+  banter_before: I'm called Ophelia here. This one's for you. This one's for you, if you're there. My name's Ophelia.
+- global_index: 8
+  set: set1
+  track_num: 8
+  title: Hound Dog
+  music_start: 2074.0
+  music_end: 2302.0
+  clip_start: 2072.5
+  clip_end: 2321.5
+  mood: medium_swing
+  banter_before: ''
+- global_index: 9
+  set: set1
+  track_num: 9
+  title: Set 1 · Tune 9
+  music_start: 2345.0
+  music_end: 2465.0
+  clip_start: 2343.5
+  clip_end: 2484.5
+  mood: medium_swing
+  banter_before: ''
+- global_index: 10
+  set: set1
+  track_num: 10
+  title: The Shape I'm In
+  music_start: 2522.0
+  music_end: 2730.0
+  clip_start: 2520.5
+  clip_end: 2749.5
+  mood: upbeat
+  banter_before: ''
+- global_index: 11
+  set: set1
+  track_num: 11
+  title: Lovesick Blues
+  music_start: 2807.0
+  music_end: 2985.0
+  clip_start: 2805.5
+  clip_end: 3004.5
+  mood: medium_swing
+  banter_before: ''
+- global_index: 12
+  set: set1
+  track_num: 12
+  title: Less Honkin' More Tonkin'
+  music_start: 3012.0
+  music_end: 3180.0
+  clip_start: 3010.5
+  clip_end: 3199.5
+  mood: upbeat
+  banter_before: ''
+- global_index: 13
+  set: set1
+  track_num: 13
+  title: Cold, Cold Heart
+  music_start: 3247.5
+  music_end: 3452.0
+  clip_start: 3246.0
+  clip_end: 3471.5
+  mood: medium_swing
+  banter_before: ''
+- global_index: 14
+  set: set2
+  track_num: 1
+  title: If You're a Viper
+  music_start: 80.0
+  music_end: 338.0
+  clip_start: 78.5
+  clip_end: 340.5
+  mood: medium_swing
+  banter_before: If you want to move the tangles and dance, go for it. Hello there.
+- global_index: 15
+  set: set2
+  track_num: 2
+  title: The Night Rider
+  music_start: 346.0
+  music_end: 503.0
+  clip_start: 344.5
+  clip_end: 522.5
+  mood: medium_swing
+  banter_before: is one of his called the Knight Rider.
+- global_index: 16
+  set: set2
+  track_num: 3
+  title: Set 2 · Tune 3
+  music_start: 529.0
+  music_end: 835.0
+  clip_start: 527.5
+  clip_end: 854.5
+  mood: upbeat
+  banter_before: ''
+- global_index: 17
+  set: set2
+  track_num: 4
+  title: Jockey Full of Bourbon
+  music_start: 883.0
+  music_end: 1132.5
+  clip_start: 881.5
+  clip_end: 1152.0
+  mood: medium_swing
+  banter_before: So we have the President back on the mic ladies and gentlemen, and you can still clear those tables
+    and dance if you like. This is a good song to dance to. We've got a jockey full of bourbon, I have no idea what
+    it's about. It's got a good groove, it's nothing to do with whiskey I would say. It's not the French royal family.
+    It's Joke A. It's a reference to the work of Versace. What? Yeah, what? W
+- global_index: 18
+  set: set2
+  track_num: 5
+  title: Set 2 · Tune 5 (Late 40s Honky Tonk)
+  music_start: 1187.5
+  music_end: 1367.5
+  clip_start: 1186.0
+  clip_end: 1387.0
+  mood: medium_swing
+  banter_before: That's the president ladies and gentlemen, Steve on the reed vocals. Oh yeah. He's going to do
+    another one of his gun songs now. This is a very old honky tonk song. This is from the late 40s.
+- global_index: 19
+  set: set2
+  track_num: 6
+  title: Set 2 · Tune 6 (Pete on Piano)
+  music_start: 1415.0
+  music_end: 1679.0
+  clip_start: 1413.5
+  clip_end: 1698.5
+  mood: upbeat
+  banter_before: We're going to do one more segment, we're going to get some special guests up to join us ladies
+    and gentlemen. Professor Goebbels is going to sing his song on the piano.
+- global_index: 20
+  set: set2
+  track_num: 7
+  title: Set 2 · Tune 7 (Special Guest)
+  music_start: 1780.5
+  music_end: 2031.0
+  clip_start: 1779.0
+  clip_end: 2050.5
+  mood: upbeat
+  banter_before: told you guys to visit the rest is history. Is anyone else visiting today because you're not
+- global_index: 21
+  set: set2
+  track_num: 8
+  title: Set 2 · Tune 8 (with Christian)
+  music_start: 2087.0
+  music_end: 2329.5
+  clip_start: 2085.5
+  clip_end: 2349.0
+  mood: upbeat
+  banter_before: ''
+- global_index: 22
+  set: set2
+  track_num: 9
+  title: Thunderstorms and Neon Signs
+  music_start: 2387.0
+  music_end: 2718.5
+  clip_start: 2385.5
+  clip_end: 2733.5
+  mood: medium_swing
+  banter_before: Yeah, well I don't have a crown for one now. For sure. He's going to do another instrument swap.
+    There's a jack of all trades over there, ladies and gentlemen. He's got an instrument coming out of all the
+    other places. We're going to play a song called Thought the Storms and Neon Signs. That's the song. is using
+    what they call Thunderstorms and Neon Sirens.
+- global_index: 23
+  set: set2
+  track_num: 10
+  title: Hey, Good Lookin'
+  music_start: 2733.0
+  music_end: 2897.5
+  clip_start: 2731.5
+  clip_end: 2916.0
+  mood: medium_swing
+  banter_before: Please sing along with us ladies and gentlemen, it's more fun when we all sing together.
+- global_index: 24
+  set: set2
+  track_num: 11
+  title: Set 2 · Tune 11
+  music_start: 2915.5
+  music_end: 3073.0
+  clip_start: 2914.0
+  clip_end: 3092.5
+  mood: upbeat
+  banter_before: ''
+- global_index: 25
+  set: set2
+  track_num: 12
+  title: Set 2 · Tune 12 (Porful)
+  music_start: 3148.5
+  music_end: 3323.0
+  clip_start: 3147.0
+  clip_end: 3342.5
+  mood: upbeat
+  banter_before: It felt wrong to get all of us a beer and you're there working hard. Yeah, that's right. Merry
+    Christmas, ladies and gentlemen. What should we do? The song is called Porphyry. We've got a few more songs
+    for you ladies and gentlemen. And then we're going to call it a day. It's been a wonderful afternoon here at
+    the Dango Island Bowling Club. We're going to be playing again on New Year's Eve. If you
+- global_index: 26
+  set: set2
+  track_num: 13
+  title: Set 2 · Tune 13 (Hank Williams III)
+  music_start: 3361.0
+  music_end: 3530.0
+  clip_start: 3359.5
+  clip_end: 3549.5
+  mood: medium_swing
+  banter_before: ''
+- global_index: 27
+  set: set2
+  track_num: 14
+  title: One More Night in Brooklyn
+  music_start: 3611.0
+  music_end: 3825.0
+  clip_start: 3609.5
+  clip_end: 3844.5
+  mood: upbeat
+  banter_before: ''
+- global_index: 28
+  set: set2
+  track_num: 15
+  title: Harlem River Blues (Dangar Island Version)
+  music_start: 3847.0
+  music_end: 4070.0
+  clip_start: 3845.5
+  clip_end: 4089.5
+  mood: upbeat
+  banter_before: We're going to sing one more song for you this one by the same artist who wrote that last song.
+    His name is Justin Townsville, son of Steve Ill and the song is a record called the Harlem River Blues. But
+    of course we don't live on the Harlem River, we live here ladies and gentlemen It's not the whole three of us,
+    so we changed the words.
+shorts:
+- index: 1
+  slug: james_guitar_&_lead_vocal_set1_1522
+  set: set1
+  youtube_title: 'James · Guitar & Vocals · Tulsa (Dangar Island Version) @ The Dangar Island Bowlo #Shorts'
+  description: James (Guitar & Lead Vocal) during Tulsa (Dangar Island Version) — The Big River All Stars live (The
+    Dangar Island Bowlo, 13th December 2026).
+  badge_title: James · Guitar & Vocals
+  badge_subtitle: TULSA (DANGAR ISLAND VERSION)
+  captions: []
+- index: 2
+  slug: banter_set1_2302
+  set: set1
+  youtube_title: 'Stage Moment Before Set 1 · Tune 9 | The Big River All Stars #Shorts'
+  description: 'Stage banter @ The Dangar Island Bowlo: That''s what we''ve heard. Oh, yeah. Oh, yeah. The air conditioning
+    doesn''t seem to be working anymore, does it? We might have to turn it out. Unless you''re sitting on the...
+    You''re sitting a lot underneath the cover here.'
+  badge_title: Stage Moment Before Set 1 · Tune 9
+  badge_subtitle: THE BIG RIVER ALL STARS · LIVE
+  captions:
+  - start_t: 2303.4
+    end_t: 2304.86
+    text: That's what we've heard.
+  - start_t: 2309.24
+    end_t: 2310.28
+    text: Oh, yeah.
+  - start_t: 2313.18
+    end_t: 2314.22
+    text: Oh, yeah.
+  - start_t: 2315.14
+    end_t: 2317.74
+    text: The air conditioning doesn't seem to be working anymore, does it?
+  - start_t: 2317.88
+    end_t: 2320.44
+    text: We might have to turn it out. Unless you're sitting on the...
+  - start_t: 2320.44
+    end_t: 2322.34
+    text: You're sitting a lot underneath the cover here.
+- index: 3
+  slug: applause_set1_2528
+  set: set1
+  youtube_title: 'Pete on Keys at The Dangar Island Bowlo #Shorts'
+  description: Live moment during The Shape I'm In — The Big River All Stars (The Dangar Island Bowlo, 13th December
+    2026).
+  badge_title: Pete on Keys
+  badge_subtitle: THE SHAPE I'M IN
+  captions: []
+- index: 4
+  slug: applause_set1_2676
+  set: set1
+  youtube_title: 'Alex on Bass at The Dangar Island Bowlo #Shorts'
+  description: Live moment during The Shape I'm In — The Big River All Stars (The Dangar Island Bowlo, 13th December
+    2026).
+  badge_title: Alex on Bass
+  badge_subtitle: THE SHAPE I'M IN
+  captions: []
+- index: 5
+  slug: banter_set1_3209
+  set: set1
+  youtube_title: 'Stage Moment Before Cold, Cold Heart | The Big River All Stars #Shorts'
+  description: 'Stage banter @ The Dangar Island Bowlo: We don''t have showers. It''s called cold, cold hot. So
+    we''re hoping to have someone in cold weather with us as we go. Cold, cold weather. Cool me down. Cool me down.
+    The sun will cool us all down.'
+  badge_title: Stage Moment Before Cold, Cold Heart
+  badge_subtitle: THE BIG RIVER ALL STARS · LIVE
+  captions:
+  - start_t: 3210.83
+    end_t: 3214.95
+    text: We don't have showers. It's called cold, cold hot.
+  - start_t: 3215.08
+    end_t: 3218.59
+    text: So we're hoping to have someone in cold weather with us as we go.
+  - start_t: 3218.7
+    end_t: 3219.99
+    text: Cold, cold weather.
+  - start_t: 3222.1
+    end_t: 3224.44
+    text: Cool me down. Cool me down. The sun will cool us all down.
+- index: 6
+  slug: steve_drums,_guitar_&_vocals_set1_3430
+  set: set1
+  youtube_title: 'Steve · Drums & Guitar · Cold, Cold Heart @ The Dangar Island Bowlo #Shorts'
+  description: Steve (Drums, Guitar & Vocals) during Cold, Cold Heart — The Big River All Stars live (The Dangar
+    Island Bowlo, 13th December 2026).
+  badge_title: Steve · Drums & Guitar
+  badge_subtitle: COLD, COLD HEART
+  captions: []
+- index: 7
+  slug: james_guitar_&_lead_vocal_set2_481
+  set: set2
+  youtube_title: 'James · Guitar & Vocals · The Night Rider @ The Dangar Island Bowlo #Shorts'
+  description: James (Guitar & Lead Vocal) during The Night Rider — The Big River All Stars live (The Dangar Island
+    Bowlo, 13th December 2026).
+  badge_title: James · Guitar & Vocals
+  badge_subtitle: THE NIGHT RIDER
+  captions: []
+- index: 8
+  slug: banter_set2_1142
+  set: set2
+  youtube_title: 'Stage Moment Before Set 2 · Tune 5 (Late 40s Honky Tonk) | The Big River All Stars #Shorts'
+  description: 'Stage banter @ The Dangar Island Bowlo: That''s the president ladies and gentlemen, Steve on the
+    reed vocals. Oh yeah. He''s going to do another one of his gun songs now. This is a very old honky tonk song.
+    This is from the late 40s.'
+  badge_title: Stage Moment Before Set 2 · Tune 5 (Late 40s Honky Tonk)
+  badge_subtitle: THE BIG RIVER ALL STARS · LIVE
+  captions:
+  - start_t: 1143.63
+    end_t: 1146.75
+    text: That's the president ladies and gentlemen, Steve on the reed vocals.
+  - start_t: 1149.39
+    end_t: 1151.69
+    text: He's going to do another one of his gun songs now.
+  - start_t: 1152.61
+    end_t: 1155.27
+    text: This is a very old honky tonk song.
+  - start_t: 1155.45
+    end_t: 1157.85
+    text: This is from the late 40s.
+- index: 9
+  slug: applause_set2_1631
+  set: set2
+  youtube_title: 'Alex on Bass at The Dangar Island Bowlo #Shorts'
+  description: Live moment during Set 2 · Tune 6 (Pete on Piano) — The Big River All Stars (The Dangar Island Bowlo,
+    13th December 2026).
+  badge_title: Alex on Bass
+  badge_subtitle: SET 2 · TUNE 6 (PETE ON PIANO)
+  captions: []
+- index: 10
+  slug: steve_drums,_guitar_&_vocals_set2_1888
+  set: set2
+  youtube_title: 'Steve · Drums & Guitar · Set 2 · Tune 7 (Special Guest) @ The Dangar Island Bowlo #Shorts'
+  description: Steve (Drums, Guitar & Vocals) during Set 2 · Tune 7 (Special Guest) — The Big River All Stars live
+    (The Dangar Island Bowlo, 13th December 2026).
+  badge_title: Steve · Drums & Guitar
+  badge_subtitle: SET 2 · TUNE 7 (SPECIAL GUEST)
+  captions: []
+- index: 11
+  slug: steve_drums,_guitar_&_vocals_set2_2135
+  set: set2
+  youtube_title: 'Steve · Drums & Guitar · Set 2 · Tune 8 (with Christian) @ The Dangar Island Bowlo #Shorts'
+  description: Steve (Drums, Guitar & Vocals) during Set 2 · Tune 8 (with Christian) — The Big River All Stars live
+    (The Dangar Island Bowlo, 13th December 2026).
+  badge_title: Steve · Drums & Guitar
+  badge_subtitle: SET 2 · TUNE 8 (WITH CHRISTIAN)
+  captions: []
+- index: 12
+  slug: steve_drums,_guitar_&_vocals_set2_2696
+  set: set2
+  youtube_title: 'Steve · Drums & Guitar · Thunderstorms and Neon Signs @ The Dangar Island Bowlo #Shorts'
+  description: Steve (Drums, Guitar & Vocals) during Thunderstorms and Neon Signs — The Big River All Stars live
+    (The Dangar Island Bowlo, 13th December 2026).
+  badge_title: Steve · Drums & Guitar
+  badge_subtitle: THUNDERSTORMS AND NEON SIGNS
+  captions: []
+- index: 13
+  slug: steve_drums,_guitar_&_vocals_set2_2875
+  set: set2
+  youtube_title: 'Steve · Drums & Guitar · Hey, Good Lookin'' @ The Dangar Island Bowlo #Shorts'
+  description: Steve (Drums, Guitar & Vocals) during Hey, Good Lookin' — The Big River All Stars live (The Dangar
+    Island Bowlo, 13th December 2026).
+  badge_title: Steve · Drums & Guitar
+  badge_subtitle: HEY, GOOD LOOKIN'
+  captions: []
+- index: 14
+  slug: pete_keys_&_vocals_set2_2918
+  set: set2
+  youtube_title: 'Pete on Keys · Set 2 · Tune 11 @ The Dangar Island Bowlo #Shorts'
+  description: Pete (Keys & Vocals) during Set 2 · Tune 11 — The Big River All Stars live (The Dangar Island Bowlo,
+    13th December 2026).
+  badge_title: Pete on Keys
+  badge_subtitle: SET 2 · TUNE 11
+  captions: []
+- index: 15
+  slug: alex_bass_&_vocals_set2_2968
+  set: set2
+  youtube_title: 'Alex on Bass · Set 2 · Tune 11 @ The Dangar Island Bowlo #Shorts'
+  description: Alex (Bass & Vocals) during Set 2 · Tune 11 — The Big River All Stars live (The Dangar Island Bowlo,
+    13th December 2026).
+  badge_title: Alex on Bass
+  badge_subtitle: SET 2 · TUNE 11
+  captions: []
+- index: 16
+  slug: steve_drums,_guitar_&_vocals_set2_3038
+  set: set2
+  youtube_title: 'Steve · Drums & Guitar · Set 2 · Tune 11 @ The Dangar Island Bowlo #Shorts'
+  description: Steve (Drums, Guitar & Vocals) during Set 2 · Tune 11 — The Big River All Stars live (The Dangar
+    Island Bowlo, 13th December 2026).
+  badge_title: Steve · Drums & Guitar
+  badge_subtitle: SET 2 · TUNE 11
+  captions: []
+- index: 17
+  slug: banter_set2_3074
+  set: set2
+  youtube_title: 'Stage Moment Before Set 2 · Tune 12 (Porful) | The Big River All Stars #Shorts'
+  description: 'Stage banter @ The Dangar Island Bowlo: That was really good. Did you get me a beer? You did? Well,
+    look at you guys. You''re the best. It felt wrong to get all of us a beer and you''re there working hard. Yeah,
+    that''s right. Merry Christmas, ladies and gentlemen. What should we do'
+  badge_title: Stage Moment Before Set 2 · Tune 12 (Porful)
+  badge_subtitle: THE BIG RIVER ALL STARS · LIVE
+  captions:
+  - start_t: 3075.41
+    end_t: 3076.89
+    text: That was really good.
+  - start_t: 3080.55
+    end_t: 3085.15
+    text: Did you get me a beer?
+  - start_t: 3085.53
+    end_t: 3087.13
+    text: You did? Well, look at you guys.
+  - start_t: 3091.37
+    end_t: 3094.29
+    text: It felt wrong to get all of us a beer
+  - start_t: 3094.29
+    end_t: 3096.31
+    text: and you're there working hard.
+  - start_t: 3096.31
+    end_t: 3098.99
+    text: Yeah, that's right. Merry Christmas, ladies and gentlemen.
+  - start_t: 3102.13
+    end_t: 3103.01
+    text: What should we do?
+  - start_t: 3105.19
+    end_t: 3106.64
+    text: The song is called Porphyry.
+  - start_t: 3106.74
+    end_t: 3108.41
+    text: We've got a few more songs for you ladies and gentlemen.
+  - start_t: 3108.93
+    end_t: 3110.15
+    text: And then we're going to call it a day.
+  - start_t: 3110.85
+    end_t: 3113.61
+    text: It's been a wonderful afternoon here at the Dango Island Bowling Club.
+  - start_t: 3114.37
+    end_t: 3116.11
+    text: We're going to be playing again on New Year's Eve.
+- index: 18
+  slug: pete_keys_&_vocals_set2_3176
+  set: set2
+  youtube_title: 'Pete on Keys · Set 2 · Tune 12 (Porful) @ The Dangar Island Bowlo #Shorts'
+  description: Pete (Keys & Vocals) during Set 2 · Tune 12 (Porful) — The Big River All Stars live (The Dangar Island
+    Bowlo, 13th December 2026).
+  badge_title: Pete on Keys
+  badge_subtitle: SET 2 · TUNE 12 (PORFUL)
+  captions: []
+- index: 19
+  slug: front_line__set2_3374
+  set: set2
+  youtube_title: 'FRONT_LINE · Set 2 · Tune 13 (Hank Williams III) @ The Dangar Island Bowlo #Shorts'
+  description: FRONT_LINE () during Set 2 · Tune 13 (Hank Williams III) — The Big River All Stars live (The Dangar
+    Island Bowlo, 13th December 2026).
+  badge_title: FRONT_LINE
+  badge_subtitle: SET 2 · TUNE 13 (HANK WILLIAMS III)
+  captions: []
+- index: 20
+  slug: steve_drums,_guitar_&_vocals_set2_3851
+  set: set2
+  youtube_title: 'Steve · Drums & Guitar · Harlem River Blues (Dangar Island Version) @ The Dangar Island Bowlo
+    #Shorts'
+  description: Steve (Drums, Guitar & Vocals) during Harlem River Blues (Dangar Island Version) — The Big River
+    All Stars live (The Dangar Island Bowlo, 13th December 2026).
+  badge_title: Steve · Drums & Guitar
+  badge_subtitle: HARLEM RIVER BLUES (DANGAR ISLAND VERSION)
+  captions: []

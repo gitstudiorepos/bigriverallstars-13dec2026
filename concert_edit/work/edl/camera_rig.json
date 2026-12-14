@@ -1,0 +1,26 @@
+{
+  "set1": {
+    "WIDE_STAGE": {"yaw": -124.0, "pitch": -2.0, "roll": 0.0, "hfov": 106.0},
+    "MEDIUM_STAGE": {"yaw": -138.0, "pitch": -2.0, "roll": 0.0, "hfov": 80.0},
+    "FRONT_LINE": {"yaw": -158.0, "pitch": -2.0, "roll": 0.0, "hfov": 58.0},
+    "RHYTHM_SECTION": {"yaw": -100.0, "pitch": -1.5, "roll": 0.0, "hfov": 64.0},
+    "JAMES_GUITAR": {"yaw": -171.0, "pitch": -6.0, "roll": 0.0, "hfov": 42.0},
+    "ALEX_BASS": {"yaw": -146.5, "pitch": 2.0, "roll": 0.0, "hfov": 46.0},
+    "STEVE_DRUMS": {"yaw": -117.0, "pitch": -2.0, "roll": 0.0, "hfov": 46.0},
+    "PETE_KEYS": {"yaw": -81.0, "pitch": -2.0, "roll": 0.0, "hfov": 44.0},
+    "AUDIENCE_WIDE": {"yaw": 122.0, "pitch": -3.0, "roll": 0.0, "hfov": 92.0},
+    "AUDIENCE_ALT": {"yaw": 148.0, "pitch": -3.0, "roll": 0.0, "hfov": 72.0}
+  },
+  "set2": {
+    "WIDE_STAGE": {"yaw": -131.0, "pitch": -2.0, "roll": 0.0, "hfov": 108.0},
+    "MEDIUM_STAGE": {"yaw": -143.0, "pitch": -2.0, "roll": 0.0, "hfov": 80.0},
+    "FRONT_LINE": {"yaw": -164.0, "pitch": -2.0, "roll": 0.0, "hfov": 58.0},
+    "RHYTHM_SECTION": {"yaw": -108.0, "pitch": -1.5, "roll": 0.0, "hfov": 68.0},
+    "JAMES_GUITAR": {"yaw": -176.0, "pitch": -5.0, "roll": 0.0, "hfov": 44.0},
+    "ALEX_BASS": {"yaw": -153.5, "pitch": 2.0, "roll": 0.0, "hfov": 44.0},
+    "STEVE_DRUMS": {"yaw": -124.0, "pitch": -2.0, "roll": 0.0, "hfov": 44.0},
+    "PETE_KEYS": {"yaw": -88.0, "pitch": -2.0, "roll": 0.0, "hfov": 44.0},
+    "AUDIENCE_WIDE": {"yaw": 122.0, "pitch": -3.0, "roll": 0.0, "hfov": 92.0},
+    "AUDIENCE_ALT": {"yaw": 148.0, "pitch": -3.0, "roll": 0.0, "hfov": 72.0}
+  }
+}
