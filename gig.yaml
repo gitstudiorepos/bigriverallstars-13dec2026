@@ -1,0 +1,96 @@
+# The Big River All Stars — Live at The Dangar Island Bowlo (13 Dec 2026)
+project:
+  name: "The Big River All Stars — Live at The Dangar Island Bowlo"
+  band_name: "The Big River All Stars"
+  venue: "The Dangar Island Bowlo"
+  date_display: "13th December 2026"
+  date_short: "13 Dec 2026"
+  file_prefix: "The_Big_River_All_Stars_Dangar_Island_Bowlo_13Dec2026"
+  genre: "Western Swing / Honky Tonk"
+  eyebrow_movie: "LIVE AT THE DANGAR ISLAND BOWLO"
+  eyebrow_credits: "LIVE AT THE DANGAR ISLAND BOWLO  ·  13TH DECEMBER 2026"
+  footer_credits: "Thank you for listening"
+
+sources:
+  raw_dir: "."
+  sets:
+    - id: set1
+      label: "Set One"
+      files: ["20261213_131730_011_012.mp4"]
+    # Uncomment once Set Two finishes exporting from Insta360 Studio:
+    # - id: set2
+    #   label: "Set Two"
+    #   files: ["20261213_144005_013_015.mp4"]
+  camera_mode: "stationary_360"
+  split_gap_sec: 180.0
+
+audio:
+  mode: "camera_only"
+  external_files: []
+  highpass_hz: 35.0
+  comp_threshold_db: -18.0
+  comp_ratio: 2.0
+  comp_attack_ms: 25.0
+  comp_release_ms: 250.0
+  comp_makeup_db: 1.5
+  target_lufs: -14.0
+  true_peak_db: -1.5
+
+lineup:
+  - name: "James"
+    instrument: "Guitar & Lead Vocal"
+    cam_id: "JAMES_GUITAR"
+    stem: "vocals"
+    badge_title: "James · Guitar & Vocals"
+  - name: "Pete"
+    instrument: "Keys & Vocals"
+    cam_id: "PETE_KEYS"
+    stem: "other"
+    badge_title: "Pete on Keys"
+  - name: "Alex"
+    instrument: "Bass & Vocals"
+    cam_id: "ALEX_BASS"
+    stem: "bass"
+    badge_title: "Alex on Bass"
+  - name: "Steve"
+    instrument: "Drums, Guitar & Vocals"
+    cam_id: "STEVE_DRUMS"
+    stem: "drums"
+    badge_title: "Steve · Drums & Guitar"
+
+transcription:
+  whisper_model: "medium"
+  language: "en"
+  banter_sensitive_pass: true
+  prompt_extras: "The Big River All Stars, The Dangar Island Bowlo, Dangar Island, Steve, Pete, Alex, James, Western Swing, Honky Tonk, Bob Wills, Hank Williams, Ernest Tubb, Merle Haggard, Buck Owens, Ray Price, Patsy Cline, Johnny Cash, Willie Nelson."
+  text_replacements:
+    "Danga Island": "Dangar Island"
+    "Dangar Island Bolo": "Dangar Island Bowlo"
+    "Danga Island Bowlo": "Dangar Island Bowlo"
+    "Big River Allstars": "Big River All Stars"
+
+setlist_hints: {}
+
+creative:
+  pacing: "calm"
+  bw_fraction: 0.14
+  vintage_fraction: 0.08
+  color_pop_budget_per_set: 4
+  lower_third_delay_sec: 2.5
+  lower_third_dur_sec: 6.0
+  render_4k_bitrate: "38M"
+  track_4k_bitrate: "35M"
+  shorts_bitrate: "16M"
+  caption_max_chars: 78
+
+deliverables:
+  full_movie: false
+  individual_tracks: true
+  showreel: false
+  highlights: true
+  highlight_lengths: [30, 60, 90, 120]
+  shorts: true
+  shorts_count: 20
+  thumbnails: true
+  youtube_kit: true
+  hashtags: "#TheBigRiverAllStars #WesternSwing #HonkyTonk #DangarIslandBowlo #LiveMusic"

@@ -43,3 +43,11 @@ venv/
 .Rproj.user/
 .env
 .env.*
+
+# autoTube Transient Render & Audio-Swap Scratch Files
+*.swapping.mp4
+*.rendering.mp4
+*.tmp
+_tmp_*.wav
+_hl_*_pre.wav
+_hl_*_norm.wav
