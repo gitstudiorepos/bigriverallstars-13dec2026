@@ -1,0 +1,181 @@
+{
+  "repo": "/Users/peter/silenus/autoTube/BigRiverAllStars13Dec26",
+  "generated_at": "2026-12-14T20:03:46+1100",
+  "expected_count": 4,
+  "verified_count": 4,
+  "decode_checked_count": 4,
+  "decode_passed_count": 4,
+  "total_input_bytes": 1377327481,
+  "total_output_bytes": 159223833,
+  "total_input_gb": 1.377,
+  "total_output_gb": 0.159,
+  "compression_ratio": 8.65,
+  "by_kind": {
+    "highlight": {
+      "count": 4,
+      "src_gb": 1.378,
+      "dst_gb": 0.16
+    }
+  },
+  "ALL_PASSED": true,
+  "decode_checks": [
+    {
+      "file": "concert_edit/deliverables/web_1080p/The_Big_River_All_Stars_Dangar_Island_Bowlo_13Dec2026_Highlight_120s_1080p_web.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "elapsed_sec": 1.51,
+      "passed": true
+    },
+    {
+      "file": "concert_edit/deliverables/web_1080p/The_Big_River_All_Stars_Dangar_Island_Bowlo_13Dec2026_Highlight_30s_1080p_web.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "elapsed_sec": 0.36,
+      "passed": true
+    },
+    {
+      "file": "concert_edit/deliverables/web_1080p/The_Big_River_All_Stars_Dangar_Island_Bowlo_13Dec2026_Highlight_60s_1080p_web.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "elapsed_sec": 0.82,
+      "passed": true
+    },
+    {
+      "file": "concert_edit/deliverables/web_1080p/The_Big_River_All_Stars_Dangar_Island_Bowlo_13Dec2026_Highlight_90s_1080p_web.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "elapsed_sec": 1.17,
+      "passed": true
+    }
+  ],
+  "files": [
+    {
+      "source": "concert_edit/deliverables/The_Big_River_All_Stars_Dangar_Island_Bowlo_13Dec2026_Highlight_120s_4K.mp4",
+      "output": "concert_edit/deliverables/web_1080p/The_Big_River_All_Stars_Dangar_Island_Bowlo_13Dec2026_Highlight_120s_1080p_web.mp4",
+      "kind": "highlight",
+      "src_bytes": 556707759,
+      "dst_bytes": 64992877,
+      "duration_sec": 120.046,
+      "duration_diff_sec": 0.0,
+      "bitrate_mbps": 4.33,
+      "resolution": "1920x1080",
+      "chapters_src": 0,
+      "chapters_dst": 0,
+      "atoms": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ],
+      "checks": {
+        "codec_h264": true,
+        "tag_avc1": true,
+        "pix_fmt_yuv420p": true,
+        "resolution_ok": true,
+        "audio_aac": true,
+        "audio_48k": true,
+        "audio_stereo": true,
+        "duration_within_0_5s": true,
+        "faststart": true,
+        "chapters_match": true
+      },
+      "passed": true
+    },
+    {
+      "source": "concert_edit/deliverables/The_Big_River_All_Stars_Dangar_Island_Bowlo_13Dec2026_Highlight_30s_4K.mp4",
+      "output": "concert_edit/deliverables/web_1080p/The_Big_River_All_Stars_Dangar_Island_Bowlo_13Dec2026_Highlight_30s_1080p_web.mp4",
+      "kind": "highlight",
+      "src_bytes": 132806047,
+      "dst_bytes": 15821271,
+      "duration_sec": 30.0,
+      "duration_diff_sec": 0.0,
+      "bitrate_mbps": 4.22,
+      "resolution": "1920x1080",
+      "chapters_src": 0,
+      "chapters_dst": 0,
+      "atoms": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ],
+      "checks": {
+        "codec_h264": true,
+        "tag_avc1": true,
+        "pix_fmt_yuv420p": true,
+        "resolution_ok": true,
+        "audio_aac": true,
+        "audio_48k": true,
+        "audio_stereo": true,
+        "duration_within_0_5s": true,
+        "faststart": true,
+        "chapters_match": true
+      },
+      "passed": true
+    },
+    {
+      "source": "concert_edit/deliverables/The_Big_River_All_Stars_Dangar_Island_Bowlo_13Dec2026_Highlight_60s_4K.mp4",
+      "output": "concert_edit/deliverables/web_1080p/The_Big_River_All_Stars_Dangar_Island_Bowlo_13Dec2026_Highlight_60s_1080p_web.mp4",
+      "kind": "highlight",
+      "src_bytes": 273732070,
+      "dst_bytes": 33644429,
+      "duration_sec": 60.005,
+      "duration_diff_sec": 0.0,
+      "bitrate_mbps": 4.49,
+      "resolution": "1920x1080",
+      "chapters_src": 0,
+      "chapters_dst": 0,
+      "atoms": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ],
+      "checks": {
+        "codec_h264": true,
+        "tag_avc1": true,
+        "pix_fmt_yuv420p": true,
+        "resolution_ok": true,
+        "audio_aac": true,
+        "audio_48k": true,
+        "audio_stereo": true,
+        "duration_within_0_5s": true,
+        "faststart": true,
+        "chapters_match": true
+      },
+      "passed": true
+    },
+    {
+      "source": "concert_edit/deliverables/The_Big_River_All_Stars_Dangar_Island_Bowlo_13Dec2026_Highlight_90s_4K.mp4",
+      "output": "concert_edit/deliverables/web_1080p/The_Big_River_All_Stars_Dangar_Island_Bowlo_13Dec2026_Highlight_90s_1080p_web.mp4",
+      "kind": "highlight",
+      "src_bytes": 414081605,
+      "dst_bytes": 44765256,
+      "duration_sec": 90.025,
+      "duration_diff_sec": 0.0,
+      "bitrate_mbps": 3.98,
+      "resolution": "1920x1080",
+      "chapters_src": 0,
+      "chapters_dst": 0,
+      "atoms": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ],
+      "checks": {
+        "codec_h264": true,
+        "tag_avc1": true,
+        "pix_fmt_yuv420p": true,
+        "resolution_ok": true,
+        "audio_aac": true,
+        "audio_48k": true,
+        "audio_stereo": true,
+        "duration_within_0_5s": true,
+        "faststart": true,
+        "chapters_match": true
+      },
+      "passed": true
+    }
+  ]
+}
