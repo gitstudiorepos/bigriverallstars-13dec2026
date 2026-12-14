@@ -1,15 +1,15 @@
 {
   "repo": "/Users/peter/silenus/autoTube/BigRiverAllStars13Dec26",
-  "generated_at": "2026-12-14T23:57:27+1100",
-  "expected_count": 44,
-  "verified_count": 44,
+  "generated_at": "2026-12-15T01:17:33+1100",
+  "expected_count": 52,
+  "verified_count": 52,
   "decode_checked_count": 14,
   "decode_passed_count": 14,
-  "total_input_bytes": 23561305567,
-  "total_output_bytes": 2768336288,
-  "total_input_gb": 23.561,
-  "total_output_gb": 2.768,
-  "compression_ratio": 8.51,
+  "total_input_bytes": 31678531815,
+  "total_output_bytes": 3689598381,
+  "total_input_gb": 31.679,
+  "total_output_gb": 3.69,
+  "compression_ratio": 8.59,
   "by_kind": {
     "highlight": {
       "count": 4,
@@ -22,9 +22,9 @@
       "dst_gb": 0.177
     },
     "track": {
-      "count": 20,
-      "src_gb": 21.214,
-      "dst_gb": 2.429
+      "count": 28,
+      "src_gb": 29.333,
+      "dst_gb": 3.35
     }
   },
   "ALL_PASSED": true,
@@ -33,98 +33,98 @@
       "file": "concert_edit/deliverables/web_1080p/The_Big_River_All_Stars_Dangar_Island_Bowlo_13Dec2026_Highlight_120s_1080p_web.mp4",
       "returncode": 0,
       "stderr": "",
-      "elapsed_sec": 1.4,
+      "elapsed_sec": 1.41,
       "passed": true
     },
     {
       "file": "concert_edit/deliverables/web_1080p/The_Big_River_All_Stars_Dangar_Island_Bowlo_13Dec2026_Highlight_30s_1080p_web.mp4",
       "returncode": 0,
       "stderr": "",
-      "elapsed_sec": 0.36,
+      "elapsed_sec": 0.35,
       "passed": true
     },
     {
       "file": "concert_edit/deliverables/web_1080p/The_Big_River_All_Stars_Dangar_Island_Bowlo_13Dec2026_Highlight_60s_1080p_web.mp4",
       "returncode": 0,
       "stderr": "",
-      "elapsed_sec": 0.76,
+      "elapsed_sec": 0.73,
       "passed": true
     },
     {
       "file": "concert_edit/deliverables/web_1080p/The_Big_River_All_Stars_Dangar_Island_Bowlo_13Dec2026_Highlight_90s_1080p_web.mp4",
       "returncode": 0,
       "stderr": "",
-      "elapsed_sec": 0.99,
+      "elapsed_sec": 0.98,
       "passed": true
     },
     {
       "file": "concert_edit/deliverables/web_1080p/shorts/07_james_guitar_lead_vocal_set2_481_web.mp4",
       "returncode": 0,
       "stderr": "",
-      "elapsed_sec": 0.23,
+      "elapsed_sec": 0.24,
       "passed": true
     },
     {
       "file": "concert_edit/deliverables/web_1080p/shorts/09_applause_set2_1631_web.mp4",
       "returncode": 0,
       "stderr": "",
-      "elapsed_sec": 0.24,
+      "elapsed_sec": 0.21,
       "passed": true
     },
     {
       "file": "concert_edit/deliverables/web_1080p/shorts/11_steve_drums_guitar_vocals_set2_2135_web.mp4",
       "returncode": 0,
       "stderr": "",
-      "elapsed_sec": 0.23,
+      "elapsed_sec": 0.21,
       "passed": true
     },
     {
       "file": "concert_edit/deliverables/web_1080p/shorts/12_steve_drums_guitar_vocals_set2_2696_web.mp4",
       "returncode": 0,
       "stderr": "",
-      "elapsed_sec": 0.25,
+      "elapsed_sec": 0.23,
       "passed": true
     },
     {
       "file": "concert_edit/deliverables/web_1080p/shorts/18_pete_keys_vocals_set2_3176_web.mp4",
       "returncode": 0,
       "stderr": "",
-      "elapsed_sec": 0.23,
+      "elapsed_sec": 0.21,
       "passed": true
     },
     {
-      "file": "concert_edit/deliverables/web_1080p/tracks/03_Set1_Lost_Highway_1080p_web.mp4",
+      "file": "concert_edit/deliverables/web_1080p/tracks/04_Set1_Whiskey_River_1080p_web.mp4",
       "returncode": 0,
       "stderr": "",
-      "elapsed_sec": 3.24,
+      "elapsed_sec": 3.13,
+      "passed": true
+    },
+    {
+      "file": "concert_edit/deliverables/web_1080p/tracks/05_Set1_Tulsa_Dangar_Island_Version_1080p_web.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "elapsed_sec": 2.81,
       "passed": true
     },
     {
       "file": "concert_edit/deliverables/web_1080p/tracks/09_Set1_Miller_Jack_Mad_Dog_1080p_web.mp4",
       "returncode": 0,
       "stderr": "",
-      "elapsed_sec": 1.62,
+      "elapsed_sec": 1.59,
       "passed": true
     },
     {
-      "file": "concert_edit/deliverables/web_1080p/tracks/10_Set1_The_Shape_Im_In_1080p_web.mp4",
+      "file": "concert_edit/deliverables/web_1080p/tracks/12_Set1_Less_Honkin_More_Tonkin_1080p_web.mp4",
       "returncode": 0,
       "stderr": "",
-      "elapsed_sec": 2.55,
+      "elapsed_sec": 2.13,
       "passed": true
     },
     {
-      "file": "concert_edit/deliverables/web_1080p/tracks/11_Set1_Lovesick_Blues_1080p_web.mp4",
+      "file": "concert_edit/deliverables/web_1080p/tracks/13_Set1_Cold_Cold_Heart_1080p_web.mp4",
       "returncode": 0,
       "stderr": "",
-      "elapsed_sec": 2.35,
-      "passed": true
-    },
-    {
-      "file": "concert_edit/deliverables/web_1080p/tracks/14_Set2_If_Youre_a_Viper_1080p_web.mp4",
-      "returncode": 0,
-      "stderr": "",
-      "elapsed_sec": 2.91,
+      "elapsed_sec": 2.54,
       "passed": true
     }
   ],
@@ -1514,6 +1514,262 @@
       "duration_sec": 271.5,
       "duration_diff_sec": 0.0,
       "bitrate_mbps": 4.16,
+      "resolution": "1920x1080",
+      "chapters_src": 0,
+      "chapters_dst": 0,
+      "atoms": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ],
+      "checks": {
+        "codec_h264": true,
+        "tag_avc1": true,
+        "pix_fmt_yuv420p": true,
+        "resolution_ok": true,
+        "audio_aac": true,
+        "audio_48k": true,
+        "audio_stereo": true,
+        "duration_within_0_5s": true,
+        "faststart": true,
+        "chapters_match": true
+      },
+      "passed": true
+    },
+    {
+      "source": "concert_edit/deliverables/tracks/21_Set2_Shake_That_Thing.mp4",
+      "output": "concert_edit/deliverables/web_1080p/tracks/21_Set2_Shake_That_Thing_1080p_web.mp4",
+      "kind": "track",
+      "src_bytes": 1163278740,
+      "dst_bytes": 132385413,
+      "duration_sec": 263.5,
+      "duration_diff_sec": 0.0,
+      "bitrate_mbps": 4.02,
+      "resolution": "1920x1080",
+      "chapters_src": 0,
+      "chapters_dst": 0,
+      "atoms": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ],
+      "checks": {
+        "codec_h264": true,
+        "tag_avc1": true,
+        "pix_fmt_yuv420p": true,
+        "resolution_ok": true,
+        "audio_aac": true,
+        "audio_48k": true,
+        "audio_stereo": true,
+        "duration_within_0_5s": true,
+        "faststart": true,
+        "chapters_match": true
+      },
+      "passed": true
+    },
+    {
+      "source": "concert_edit/deliverables/tracks/22_Set2_Thunderstorms_and_Neon_Signs.mp4",
+      "output": "concert_edit/deliverables/web_1080p/tracks/22_Set2_Thunderstorms_and_Neon_Signs_1080p_web.mp4",
+      "kind": "track",
+      "src_bytes": 1535006713,
+      "dst_bytes": 166522051,
+      "duration_sec": 348.0,
+      "duration_diff_sec": 0.0,
+      "bitrate_mbps": 3.83,
+      "resolution": "1920x1080",
+      "chapters_src": 0,
+      "chapters_dst": 0,
+      "atoms": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ],
+      "checks": {
+        "codec_h264": true,
+        "tag_avc1": true,
+        "pix_fmt_yuv420p": true,
+        "resolution_ok": true,
+        "audio_aac": true,
+        "audio_48k": true,
+        "audio_stereo": true,
+        "duration_within_0_5s": true,
+        "faststart": true,
+        "chapters_match": true
+      },
+      "passed": true
+    },
+    {
+      "source": "concert_edit/deliverables/tracks/23_Set2_Hey_Good_Lookin.mp4",
+      "output": "concert_edit/deliverables/web_1080p/tracks/23_Set2_Hey_Good_Lookin_1080p_web.mp4",
+      "kind": "track",
+      "src_bytes": 813670415,
+      "dst_bytes": 87444546,
+      "duration_sec": 184.5,
+      "duration_diff_sec": 0.0,
+      "bitrate_mbps": 3.79,
+      "resolution": "1920x1080",
+      "chapters_src": 0,
+      "chapters_dst": 0,
+      "atoms": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ],
+      "checks": {
+        "codec_h264": true,
+        "tag_avc1": true,
+        "pix_fmt_yuv420p": true,
+        "resolution_ok": true,
+        "audio_aac": true,
+        "audio_48k": true,
+        "audio_stereo": true,
+        "duration_within_0_5s": true,
+        "faststart": true,
+        "chapters_match": true
+      },
+      "passed": true
+    },
+    {
+      "source": "concert_edit/deliverables/tracks/24_Set2_Have_Yourself_a_Merry_Little_Christmas.mp4",
+      "output": "concert_edit/deliverables/web_1080p/tracks/24_Set2_Have_Yourself_a_Merry_Little_Christmas_1080p_web.mp4",
+      "kind": "track",
+      "src_bytes": 787510271,
+      "dst_bytes": 84455492,
+      "duration_sec": 178.5,
+      "duration_diff_sec": 0.0,
+      "bitrate_mbps": 3.79,
+      "resolution": "1920x1080",
+      "chapters_src": 0,
+      "chapters_dst": 0,
+      "atoms": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ],
+      "checks": {
+        "codec_h264": true,
+        "tag_avc1": true,
+        "pix_fmt_yuv420p": true,
+        "resolution_ok": true,
+        "audio_aac": true,
+        "audio_48k": true,
+        "audio_stereo": true,
+        "duration_within_0_5s": true,
+        "faststart": true,
+        "chapters_match": true
+      },
+      "passed": true
+    },
+    {
+      "source": "concert_edit/deliverables/tracks/25_Set2_Poor_Fool.mp4",
+      "output": "concert_edit/deliverables/web_1080p/tracks/25_Set2_Poor_Fool_1080p_web.mp4",
+      "kind": "track",
+      "src_bytes": 863810553,
+      "dst_bytes": 102111668,
+      "duration_sec": 195.5,
+      "duration_diff_sec": 0.0,
+      "bitrate_mbps": 4.18,
+      "resolution": "1920x1080",
+      "chapters_src": 0,
+      "chapters_dst": 0,
+      "atoms": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ],
+      "checks": {
+        "codec_h264": true,
+        "tag_avc1": true,
+        "pix_fmt_yuv420p": true,
+        "resolution_ok": true,
+        "audio_aac": true,
+        "audio_48k": true,
+        "audio_stereo": true,
+        "duration_within_0_5s": true,
+        "faststart": true,
+        "chapters_match": true
+      },
+      "passed": true
+    },
+    {
+      "source": "concert_edit/deliverables/tracks/26_Set2_7_Months_39_Days.mp4",
+      "output": "concert_edit/deliverables/web_1080p/tracks/26_Set2_7_Months_39_Days_1080p_web.mp4",
+      "kind": "track",
+      "src_bytes": 838581807,
+      "dst_bytes": 101815633,
+      "duration_sec": 190.0,
+      "duration_diff_sec": 0.0,
+      "bitrate_mbps": 4.29,
+      "resolution": "1920x1080",
+      "chapters_src": 0,
+      "chapters_dst": 0,
+      "atoms": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ],
+      "checks": {
+        "codec_h264": true,
+        "tag_avc1": true,
+        "pix_fmt_yuv420p": true,
+        "resolution_ok": true,
+        "audio_aac": true,
+        "audio_48k": true,
+        "audio_stereo": true,
+        "duration_within_0_5s": true,
+        "faststart": true,
+        "chapters_match": true
+      },
+      "passed": true
+    },
+    {
+      "source": "concert_edit/deliverables/tracks/27_Set2_One_More_Night_in_Brooklyn.mp4",
+      "output": "concert_edit/deliverables/web_1080p/tracks/27_Set2_One_More_Night_in_Brooklyn_1080p_web.mp4",
+      "kind": "track",
+      "src_bytes": 1037638836,
+      "dst_bytes": 114806211,
+      "duration_sec": 235.0,
+      "duration_diff_sec": 0.0,
+      "bitrate_mbps": 3.91,
+      "resolution": "1920x1080",
+      "chapters_src": 0,
+      "chapters_dst": 0,
+      "atoms": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ],
+      "checks": {
+        "codec_h264": true,
+        "tag_avc1": true,
+        "pix_fmt_yuv420p": true,
+        "resolution_ok": true,
+        "audio_aac": true,
+        "audio_48k": true,
+        "audio_stereo": true,
+        "duration_within_0_5s": true,
+        "faststart": true,
+        "chapters_match": true
+      },
+      "passed": true
+    },
+    {
+      "source": "concert_edit/deliverables/tracks/28_Set2_Harlem_River_Blues_Dangar_Island_Version.mp4",
+      "output": "concert_edit/deliverables/web_1080p/tracks/28_Set2_Harlem_River_Blues_Dangar_Island_Version_1080p_web.mp4",
+      "kind": "track",
+      "src_bytes": 1077728913,
+      "dst_bytes": 131721079,
+      "duration_sec": 244.0,
+      "duration_diff_sec": 0.0,
+      "bitrate_mbps": 4.32,
       "resolution": "1920x1080",
       "chapters_src": 0,
       "chapters_dst": 0,
