@@ -1,0 +1,1889 @@
+{
+  "disjoint_verified": true,
+  "reels": {
+    "30": {
+      "target_sec": 30,
+      "fade_d": 0.4,
+      "credits_dur": 3.2,
+      "credits_fade": 0.7,
+      "vignettes": [
+        {
+          "name": "v01_alex_bass",
+          "set": "set1",
+          "start_t": 1399.0,
+          "end_t": 1406.17,
+          "track_num": 5,
+          "track_title": "Tulsa (Dangar Island Version)",
+          "shots": [
+            {
+              "start_t": 1399.0,
+              "end_t": 1402.44,
+              "yaw0": -146.5,
+              "pitch0": 2.0,
+              "roll0": 0.0,
+              "fov0": 48.0,
+              "yaw1": -146.5,
+              "pitch1": 2.0,
+              "roll1": 0.0,
+              "fov1": 42.5,
+              "easing": "smoothstep",
+              "look": "honkytonk_neon",
+              "transition_in": "cut",
+              "transition_dur": 0.0
+            },
+            {
+              "start_t": 1402.44,
+              "end_t": 1406.17,
+              "yaw0": 0.0,
+              "pitch0": 0.0,
+              "roll0": 0.0,
+              "fov0": 70.0,
+              "yaw1": 0.0,
+              "pitch1": 0.0,
+              "roll1": 0.0,
+              "fov1": 70.0,
+              "easing": "smoothstep",
+              "look": "honkytonk_neon",
+              "transition_in": "cut",
+              "transition_dur": 0.0,
+              "gutter_px": 10,
+              "gutter_color": [
+                224,
+                159,
+                62
+              ],
+              "panels": [
+                {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "w": 0.5,
+                  "h": 1.0,
+                  "yaw0": -146.5,
+                  "pitch0": 2.0,
+                  "roll0": 0.0,
+                  "fov0": 38.38,
+                  "yaw1": -146.5,
+                  "pitch1": 2.0,
+                  "roll1": 0.0,
+                  "fov1": 32.38,
+                  "look": "honkytonk_neon"
+                },
+                {
+                  "x": 0.5,
+                  "y": 0.0,
+                  "w": 0.5,
+                  "h": 1.0,
+                  "yaw0": -167.5,
+                  "pitch0": -6.0,
+                  "roll0": 0.0,
+                  "fov0": 32.76,
+                  "yaw1": -174.5,
+                  "pitch1": -6.0,
+                  "roll1": 0.0,
+                  "fov1": 32.76,
+                  "look": "technicolor_swing"
+                }
+              ]
+            }
+          ],
+          "overlays": [
+            {
+              "type": "reel_title_slate",
+              "style": "neon_marquee",
+              "start_t": 1399.3,
+              "end_t": 1403.2,
+              "fade_in": 0.25,
+              "fade_out": 0.4,
+              "title": "The Big River All Stars",
+              "subtitle": "HONKY TONK NEON BLITZ \u00b7 The Dangar Island Bowlo"
+            }
+          ]
+        },
+        {
+          "name": "v02_steve_drums",
+          "set": "set1",
+          "start_t": 2917.0,
+          "end_t": 2924.18,
+          "track_num": 11,
+          "track_title": "Lovesick Blues",
+          "shots": [
+            {
+              "start_t": 2917.0,
+              "end_t": 2920.45,
+              "yaw0": -117.0,
+              "pitch0": -2.0,
+              "roll0": 0.0,
+              "fov0": 48.0,
+              "yaw1": -117.0,
+              "pitch1": -2.0,
+              "roll1": 0.0,
+              "fov1": 42.5,
+              "easing": "smoothstep",
+              "look": "honkytonk_neon",
+              "transition_in": "cut",
+              "transition_dur": 0.0
+            },
+            {
+              "start_t": 2920.45,
+              "end_t": 2924.18,
+              "yaw0": 0.0,
+              "pitch0": 0.0,
+              "roll0": 0.0,
+              "fov0": 70.0,
+              "yaw1": 0.0,
+              "pitch1": 0.0,
+              "roll1": 0.0,
+              "fov1": 70.0,
+              "easing": "smoothstep",
+              "look": "honkytonk_neon",
+              "transition_in": "cut",
+              "transition_dur": 0.0,
+              "gutter_px": 10,
+              "gutter_color": [
+                224,
+                159,
+                62
+              ],
+              "panels": [
+                {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "w": 0.3333,
+                  "h": 1.0,
+                  "yaw0": -117.0,
+                  "pitch0": -2.0,
+                  "roll0": 0.0,
+                  "fov0": 35.62,
+                  "yaw1": -117.0,
+                  "pitch1": -2.0,
+                  "roll1": 0.0,
+                  "fov1": 29.62,
+                  "look": "honkytonk_neon"
+                },
+                {
+                  "x": 0.3333,
+                  "y": 0.0,
+                  "w": 0.3334,
+                  "h": 1.0,
+                  "yaw0": -84.5,
+                  "pitch0": -2.0,
+                  "roll0": 0.0,
+                  "fov0": 31.68,
+                  "yaw1": -77.5,
+                  "pitch1": -2.0,
+                  "roll1": 0.0,
+                  "fov1": 31.68,
+                  "look": "technicolor_swing"
+                },
+                {
+                  "x": 0.6667,
+                  "y": 0.0,
+                  "w": 0.3333,
+                  "h": 1.0,
+                  "yaw0": -146.5,
+                  "pitch0": 2.0,
+                  "roll0": 0.0,
+                  "fov0": 33.38,
+                  "yaw1": -146.5,
+                  "pitch1": 2.0,
+                  "roll1": 0.0,
+                  "fov1": 38.88,
+                  "look": "bw_silver"
+                }
+              ]
+            }
+          ],
+          "overlays": [
+            {
+              "type": "musician_callout",
+              "position": "bottom_left",
+              "start_t": 2917.4,
+              "end_t": 2920.4,
+              "fade_in": 0.25,
+              "fade_out": 0.4,
+              "name": "Steve",
+              "role": "Drums, Guitar & Vocals"
+            }
+          ]
+        },
+        {
+          "name": "v03_pete_keys",
+          "set": "set1",
+          "start_t": 3074.0,
+          "end_t": 3081.18,
+          "track_num": 12,
+          "track_title": "Less Honkin' More Tonkin'",
+          "shots": [
+            {
+              "start_t": 3074.0,
+              "end_t": 3077.45,
+              "yaw0": -81.0,
+              "pitch0": -2.0,
+              "roll0": 0.0,
+              "fov0": 46.0,
+              "yaw1": -81.0,
+              "pitch1": -2.0,
+              "roll1": 0.0,
+              "fov1": 40.5,
+              "easing": "smoothstep",
+              "look": "honkytonk_neon",
+              "transition_in": "cut",
+              "transition_dur": 0.0
+            },
+            {
+              "start_t": 3077.45,
+              "end_t": 3081.18,
+              "yaw0": 0.0,
+              "pitch0": 0.0,
+              "roll0": 0.0,
+              "fov0": 70.0,
+              "yaw1": 0.0,
+              "pitch1": 0.0,
+              "roll1": 0.0,
+              "fov1": 70.0,
+              "easing": "smoothstep",
+              "look": "honkytonk_neon",
+              "transition_in": "cut",
+              "transition_dur": 0.0,
+              "gutter_px": 10,
+              "gutter_color": [
+                224,
+                159,
+                62
+              ],
+              "panels": [
+                {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "w": 0.5,
+                  "h": 1.0,
+                  "yaw0": -81.0,
+                  "pitch0": -2.0,
+                  "roll0": 0.0,
+                  "fov0": 36.82,
+                  "yaw1": -81.0,
+                  "pitch1": -2.0,
+                  "roll1": 0.0,
+                  "fov1": 30.82,
+                  "look": "honkytonk_neon"
+                },
+                {
+                  "x": 0.5,
+                  "y": 0.0,
+                  "w": 0.5,
+                  "h": 1.0,
+                  "yaw0": -113.5,
+                  "pitch0": -2.0,
+                  "roll0": 0.0,
+                  "fov0": 35.88,
+                  "yaw1": -120.5,
+                  "pitch1": -2.0,
+                  "roll1": 0.0,
+                  "fov1": 35.88,
+                  "look": "technicolor_swing"
+                }
+              ]
+            }
+          ],
+          "overlays": [
+            {
+              "type": "musician_callout",
+              "position": "bottom_left",
+              "start_t": 3074.4,
+              "end_t": 3077.4,
+              "fade_in": 0.25,
+              "fade_out": 0.4,
+              "name": "Pete",
+              "role": "Keys & Vocals"
+            }
+          ]
+        },
+        {
+          "name": "v04_james_guitar",
+          "set": "set2",
+          "start_t": 106.0,
+          "end_t": 113.17,
+          "track_num": 1,
+          "track_title": "If You're a Viper",
+          "shots": [
+            {
+              "start_t": 106.0,
+              "end_t": 109.44,
+              "yaw0": -176.0,
+              "pitch0": -5.0,
+              "roll0": 0.0,
+              "fov0": 46.0,
+              "yaw1": -176.0,
+              "pitch1": -5.0,
+              "roll1": 0.0,
+              "fov1": 40.5,
+              "easing": "smoothstep",
+              "look": "honkytonk_neon",
+              "transition_in": "cut",
+              "transition_dur": 0.0
+            },
+            {
+              "start_t": 109.44,
+              "end_t": 113.17,
+              "yaw0": 0.0,
+              "pitch0": 0.0,
+              "roll0": 0.0,
+              "fov0": 70.0,
+              "yaw1": 0.0,
+              "pitch1": 0.0,
+              "roll1": 0.0,
+              "fov1": 70.0,
+              "easing": "smoothstep",
+              "look": "honkytonk_neon",
+              "transition_in": "cut",
+              "transition_dur": 0.0,
+              "gutter_px": 10,
+              "gutter_color": [
+                224,
+                159,
+                62
+              ],
+              "panels": [
+                {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "w": 0.3333,
+                  "h": 1.0,
+                  "yaw0": -176.0,
+                  "pitch0": -5.0,
+                  "roll0": 0.0,
+                  "fov0": 34.18,
+                  "yaw1": -176.0,
+                  "pitch1": -5.0,
+                  "roll1": 0.0,
+                  "fov1": 28.18,
+                  "look": "honkytonk_neon"
+                },
+                {
+                  "x": 0.3333,
+                  "y": 0.0,
+                  "w": 0.3334,
+                  "h": 1.0,
+                  "yaw0": -91.5,
+                  "pitch0": -2.0,
+                  "roll0": 0.0,
+                  "fov0": 31.68,
+                  "yaw1": -84.5,
+                  "pitch1": -2.0,
+                  "roll1": 0.0,
+                  "fov1": 31.68,
+                  "look": "technicolor_swing"
+                },
+                {
+                  "x": 0.6667,
+                  "y": 0.0,
+                  "w": 0.3333,
+                  "h": 1.0,
+                  "yaw0": -153.5,
+                  "pitch0": 2.0,
+                  "roll0": 0.0,
+                  "fov0": 31.82,
+                  "yaw1": -153.5,
+                  "pitch1": 2.0,
+                  "roll1": 0.0,
+                  "fov1": 37.32,
+                  "look": "bw_silver"
+                }
+              ]
+            }
+          ],
+          "overlays": [
+            {
+              "type": "musician_callout",
+              "position": "bottom_left",
+              "start_t": 106.4,
+              "end_t": 109.4,
+              "fade_in": 0.25,
+              "fade_out": 0.4,
+              "name": "James",
+              "role": "Guitar & Lead Vocal"
+            }
+          ]
+        }
+      ]
+    },
+    "60": {
+      "target_sec": 60,
+      "fade_d": 0.7,
+      "credits_dur": 4.5,
+      "credits_fade": 1.0,
+      "vignettes": [
+        {
+          "name": "v01_wide_stage",
+          "set": "set1",
+          "start_t": 588.0,
+          "end_t": 598.0,
+          "track_num": 2,
+          "track_title": "Lonesome Train",
+          "shots": [
+            {
+              "start_t": 588.0,
+              "end_t": 598.0,
+              "yaw0": -128.0,
+              "pitch0": -2.0,
+              "roll0": 0.0,
+              "fov0": 106.0,
+              "yaw1": -120.0,
+              "pitch1": -2.0,
+              "roll1": 0.0,
+              "fov1": 106.0,
+              "easing": "smoothstep",
+              "look": "kodachrome_70s",
+              "transition_in": "cut",
+              "transition_dur": 0.0
+            }
+          ],
+          "overlays": [
+            {
+              "type": "reel_title_slate",
+              "style": "roadhouse_70s",
+              "start_t": 588.4,
+              "end_t": 592.8,
+              "fade_in": 0.35,
+              "fade_out": 0.5,
+              "title": "The Big River All Stars",
+              "subtitle": "70S ROADHOUSE SPLIT-SCREEN \u00b7 The Dangar Island Bowlo"
+            }
+          ]
+        },
+        {
+          "name": "v02_steve_drums",
+          "set": "set1",
+          "start_t": 1411.0,
+          "end_t": 1421.0,
+          "track_num": 5,
+          "track_title": "Tulsa (Dangar Island Version)",
+          "shots": [
+            {
+              "start_t": 1411.0,
+              "end_t": 1421.0,
+              "yaw0": 0.0,
+              "pitch0": 0.0,
+              "roll0": 0.0,
+              "fov0": 70.0,
+              "yaw1": 0.0,
+              "pitch1": 0.0,
+              "roll1": 0.0,
+              "fov1": 70.0,
+              "easing": "smoothstep",
+              "look": "kodachrome_70s",
+              "transition_in": "cut",
+              "transition_dur": 0.0,
+              "gutter_px": 10,
+              "gutter_color": [
+                242,
+                232,
+                212
+              ],
+              "panels": [
+                {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "w": 0.3333,
+                  "h": 1.0,
+                  "yaw0": -117.0,
+                  "pitch0": -2.0,
+                  "roll0": 0.0,
+                  "fov0": 35.62,
+                  "yaw1": -117.0,
+                  "pitch1": -2.0,
+                  "roll1": 0.0,
+                  "fov1": 29.62,
+                  "look": "kodachrome_70s"
+                },
+                {
+                  "x": 0.3333,
+                  "y": 0.0,
+                  "w": 0.3334,
+                  "h": 1.0,
+                  "yaw0": -81.0,
+                  "pitch0": -2.0,
+                  "roll0": 0.0,
+                  "fov0": 32.56,
+                  "yaw1": -81.0,
+                  "pitch1": -2.0,
+                  "roll1": 0.0,
+                  "fov1": 32.56,
+                  "look": "bw_silver"
+                },
+                {
+                  "x": 0.6667,
+                  "y": 0.0,
+                  "w": 0.3333,
+                  "h": 1.0,
+                  "yaw0": -146.5,
+                  "pitch0": 2.0,
+                  "roll0": 0.0,
+                  "fov0": 30.62,
+                  "yaw1": -146.5,
+                  "pitch1": 2.0,
+                  "roll1": 0.0,
+                  "fov1": 36.12,
+                  "look": "kodachrome_70s"
+                }
+              ]
+            }
+          ],
+          "overlays": [
+            {
+              "type": "musician_callout",
+              "position": "top_right",
+              "start_t": 1411.6,
+              "end_t": 1415.2,
+              "fade_in": 0.3,
+              "fade_out": 0.45,
+              "name": "Steve",
+              "role": "Drums, Guitar & Vocals"
+            }
+          ]
+        },
+        {
+          "name": "v03_james_guitar",
+          "set": "set1",
+          "start_t": 2845.0,
+          "end_t": 2855.0,
+          "track_num": 11,
+          "track_title": "Lovesick Blues",
+          "shots": [
+            {
+              "start_t": 2845.0,
+              "end_t": 2855.0,
+              "yaw0": 0.0,
+              "pitch0": 0.0,
+              "roll0": 0.0,
+              "fov0": 70.0,
+              "yaw1": 0.0,
+              "pitch1": 0.0,
+              "roll1": 0.0,
+              "fov1": 70.0,
+              "easing": "smoothstep",
+              "look": "kodachrome_70s",
+              "transition_in": "cut",
+              "transition_dur": 0.0,
+              "gutter_px": 10,
+              "gutter_color": [
+                242,
+                232,
+                212
+              ],
+              "panels": [
+                {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "w": 0.5,
+                  "h": 1.0,
+                  "yaw0": -171.0,
+                  "pitch0": -6.0,
+                  "roll0": 0.0,
+                  "fov0": 35.26,
+                  "yaw1": -171.0,
+                  "pitch1": -6.0,
+                  "roll1": 0.0,
+                  "fov1": 29.26,
+                  "look": "kodachrome_70s"
+                },
+                {
+                  "x": 0.5,
+                  "y": 0.0,
+                  "w": 0.5,
+                  "h": 1.0,
+                  "yaw0": -120.5,
+                  "pitch0": -2.0,
+                  "roll0": 0.0,
+                  "fov0": 36.8,
+                  "yaw1": -113.5,
+                  "pitch1": -2.0,
+                  "roll1": 0.0,
+                  "fov1": 36.8,
+                  "look": "bw_silver"
+                }
+              ]
+            }
+          ],
+          "overlays": []
+        },
+        {
+          "name": "v04_alex_bass",
+          "set": "set1",
+          "start_t": 3050.0,
+          "end_t": 3060.0,
+          "track_num": 12,
+          "track_title": "Less Honkin' More Tonkin'",
+          "shots": [
+            {
+              "start_t": 3050.0,
+              "end_t": 3060.0,
+              "yaw0": -146.5,
+              "pitch0": 2.0,
+              "roll0": 0.0,
+              "fov0": 48.0,
+              "yaw1": -146.5,
+              "pitch1": 2.0,
+              "roll1": 0.0,
+              "fov1": 42.5,
+              "easing": "smoothstep",
+              "look": "kodachrome_70s",
+              "transition_in": "cut",
+              "transition_dur": 0.0
+            }
+          ],
+          "overlays": [
+            {
+              "type": "musician_callout",
+              "position": "top_right",
+              "start_t": 3050.6,
+              "end_t": 3054.2,
+              "fade_in": 0.3,
+              "fade_out": 0.45,
+              "name": "Alex",
+              "role": "Bass & Vocals"
+            }
+          ]
+        },
+        {
+          "name": "v05_pete_keys",
+          "set": "set2",
+          "start_t": 118.0,
+          "end_t": 128.0,
+          "track_num": 1,
+          "track_title": "If You're a Viper",
+          "shots": [
+            {
+              "start_t": 118.0,
+              "end_t": 128.0,
+              "yaw0": 0.0,
+              "pitch0": 0.0,
+              "roll0": 0.0,
+              "fov0": 70.0,
+              "yaw1": 0.0,
+              "pitch1": 0.0,
+              "roll1": 0.0,
+              "fov1": 70.0,
+              "easing": "smoothstep",
+              "look": "kodachrome_70s",
+              "transition_in": "cut",
+              "transition_dur": 0.0,
+              "gutter_px": 10,
+              "gutter_color": [
+                242,
+                232,
+                212
+              ],
+              "panels": [
+                {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "w": 0.3333,
+                  "h": 1.0,
+                  "yaw0": -88.0,
+                  "pitch0": -2.0,
+                  "roll0": 0.0,
+                  "fov0": 34.18,
+                  "yaw1": -88.0,
+                  "pitch1": -2.0,
+                  "roll1": 0.0,
+                  "fov1": 28.18,
+                  "look": "kodachrome_70s"
+                },
+                {
+                  "x": 0.3333,
+                  "y": 0.0,
+                  "w": 0.3334,
+                  "h": 1.0,
+                  "yaw0": -153.5,
+                  "pitch0": 2.0,
+                  "roll0": 0.0,
+                  "fov0": 32.56,
+                  "yaw1": -153.5,
+                  "pitch1": 2.0,
+                  "roll1": 0.0,
+                  "fov1": 32.56,
+                  "look": "bw_silver"
+                },
+                {
+                  "x": 0.6667,
+                  "y": 0.0,
+                  "w": 0.3333,
+                  "h": 1.0,
+                  "yaw0": -124.0,
+                  "pitch0": -2.0,
+                  "roll0": 0.0,
+                  "fov0": 29.18,
+                  "yaw1": -124.0,
+                  "pitch1": -2.0,
+                  "roll1": 0.0,
+                  "fov1": 34.68,
+                  "look": "kodachrome_70s"
+                }
+              ]
+            }
+          ],
+          "overlays": [
+            {
+              "type": "musician_callout",
+              "position": "bottom_left",
+              "start_t": 118.6,
+              "end_t": 122.2,
+              "fade_in": 0.3,
+              "fade_out": 0.45,
+              "name": "Pete",
+              "role": "Keys & Vocals"
+            }
+          ]
+        },
+        {
+          "name": "v06_audience_wide",
+          "set": "set2",
+          "start_t": 3435.0,
+          "end_t": 3445.0,
+          "track_num": 13,
+          "track_title": "7 Months, 39 Days",
+          "shots": [
+            {
+              "start_t": 3435.0,
+              "end_t": 3445.0,
+              "yaw0": 122.0,
+              "pitch0": -3.0,
+              "roll0": 0.0,
+              "fov0": 94.0,
+              "yaw1": 122.0,
+              "pitch1": -3.0,
+              "roll1": 0.0,
+              "fov1": 88.5,
+              "easing": "smoothstep",
+              "look": "kodachrome_70s",
+              "transition_in": "cut",
+              "transition_dur": 0.0
+            }
+          ],
+          "overlays": []
+        }
+      ]
+    },
+    "90": {
+      "target_sec": 90,
+      "fade_d": 0.8,
+      "credits_dur": 5.0,
+      "credits_fade": 1.1,
+      "vignettes": [
+        {
+          "name": "v01_pete_keys",
+          "set": "set1",
+          "start_t": 281.0,
+          "end_t": 291.28,
+          "track_num": 1,
+          "track_title": "Jungle Lullaby",
+          "shots": [
+            {
+              "start_t": 281.0,
+              "end_t": 291.28,
+              "yaw0": -85.0,
+              "pitch0": -2.0,
+              "roll0": 0.0,
+              "fov0": 44.0,
+              "yaw1": -77.0,
+              "pitch1": -2.0,
+              "roll1": 0.0,
+              "fov1": 44.0,
+              "easing": "smoothstep",
+              "look": "sepia_rodeo",
+              "transition_in": "cut",
+              "transition_dur": 0.0
+            }
+          ],
+          "overlays": [
+            {
+              "type": "reel_title_slate",
+              "style": "rodeo_poster",
+              "start_t": 281.5,
+              "end_t": 286.2,
+              "fade_in": 0.4,
+              "fade_out": 0.6,
+              "title": "The Big River All Stars",
+              "subtitle": "WESTERN SWING DANCEHALL \u00b7 THE DANGAR ISLAND BOWLO \u00b7 13 DEC 2026"
+            }
+          ]
+        },
+        {
+          "name": "v02_james_guitar",
+          "set": "set1",
+          "start_t": 1459.0,
+          "end_t": 1469.28,
+          "track_num": 5,
+          "track_title": "Tulsa (Dangar Island Version)",
+          "shots": [
+            {
+              "start_t": 1459.0,
+              "end_t": 1469.28,
+              "yaw0": -171.0,
+              "pitch0": -6.0,
+              "roll0": 0.0,
+              "fov0": 44.0,
+              "yaw1": -171.0,
+              "pitch1": -6.0,
+              "roll1": 0.0,
+              "fov1": 38.5,
+              "easing": "smoothstep",
+              "look": "sepia_rodeo",
+              "transition_in": "cut",
+              "transition_dur": 0.0
+            }
+          ],
+          "overlays": []
+        },
+        {
+          "name": "v03_alex_bass",
+          "set": "set1",
+          "start_t": 1647.0,
+          "end_t": 1657.28,
+          "track_num": 6,
+          "track_title": "Shotgun Boogie",
+          "shots": [
+            {
+              "start_t": 1647.0,
+              "end_t": 1657.28,
+              "yaw0": 0.0,
+              "pitch0": 0.0,
+              "roll0": 0.0,
+              "fov0": 70.0,
+              "yaw1": 0.0,
+              "pitch1": 0.0,
+              "roll1": 0.0,
+              "fov1": 70.0,
+              "easing": "smoothstep",
+              "look": "technicolor_swing",
+              "transition_in": "cut",
+              "transition_dur": 0.0,
+              "gutter_px": 10,
+              "gutter_color": [
+                224,
+                159,
+                62
+              ],
+              "panels": [
+                {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "w": 0.65,
+                  "h": 1.0,
+                  "yaw0": -146.5,
+                  "pitch0": 2.0,
+                  "roll0": 0.0,
+                  "fov0": 42.98,
+                  "yaw1": -146.5,
+                  "pitch1": 2.0,
+                  "roll1": 0.0,
+                  "fov1": 36.98,
+                  "look": "technicolor_swing"
+                },
+                {
+                  "x": 0.65,
+                  "y": 0.0,
+                  "w": 0.35,
+                  "h": 0.5,
+                  "yaw0": -120.5,
+                  "pitch0": -2.0,
+                  "roll0": 0.0,
+                  "fov0": 33.12,
+                  "yaw1": -113.5,
+                  "pitch1": -2.0,
+                  "roll1": 0.0,
+                  "fov1": 33.12,
+                  "look": "kodachrome_70s"
+                },
+                {
+                  "x": 0.65,
+                  "y": 0.5,
+                  "w": 0.35,
+                  "h": 0.5,
+                  "yaw0": 122.0,
+                  "pitch0": -3.0,
+                  "roll0": 0.0,
+                  "fov0": 69.26,
+                  "yaw1": 122.0,
+                  "pitch1": -3.0,
+                  "roll1": 0.0,
+                  "fov1": 74.76,
+                  "look": "sepia_rodeo"
+                }
+              ]
+            }
+          ],
+          "overlays": [
+            {
+              "type": "musician_callout",
+              "position": "bottom_left",
+              "start_t": 1647.6,
+              "end_t": 1651.4,
+              "fade_in": 0.35,
+              "fade_out": 0.5,
+              "name": "Alex",
+              "role": "Bass & Vocals \u00b7 Shotgun Boogie"
+            }
+          ]
+        },
+        {
+          "name": "v04_pete_keys",
+          "set": "set1",
+          "start_t": 3158.0,
+          "end_t": 3168.28,
+          "track_num": 12,
+          "track_title": "Less Honkin' More Tonkin'",
+          "shots": [
+            {
+              "start_t": 3158.0,
+              "end_t": 3168.28,
+              "yaw0": -81.0,
+              "pitch0": -2.0,
+              "roll0": 0.0,
+              "fov0": 46.0,
+              "yaw1": -81.0,
+              "pitch1": -2.0,
+              "roll1": 0.0,
+              "fov1": 40.5,
+              "easing": "smoothstep",
+              "look": "technicolor_swing",
+              "transition_in": "cut",
+              "transition_dur": 0.0
+            }
+          ],
+          "overlays": []
+        },
+        {
+          "name": "v05_james_guitar",
+          "set": "set2",
+          "start_t": 154.0,
+          "end_t": 164.28,
+          "track_num": 1,
+          "track_title": "If You're a Viper",
+          "shots": [
+            {
+              "start_t": 154.0,
+              "end_t": 164.28,
+              "yaw0": -176.0,
+              "pitch0": -5.0,
+              "roll0": 0.0,
+              "fov0": 46.0,
+              "yaw1": -176.0,
+              "pitch1": -5.0,
+              "roll1": 0.0,
+              "fov1": 40.5,
+              "easing": "smoothstep",
+              "look": "technicolor_swing",
+              "transition_in": "cut",
+              "transition_dur": 0.0
+            }
+          ],
+          "overlays": [
+            {
+              "type": "musician_callout",
+              "position": "bottom_left",
+              "start_t": 154.6,
+              "end_t": 158.4,
+              "fade_in": 0.35,
+              "fade_out": 0.5,
+              "name": "James",
+              "role": "Guitar & Lead Vocal \u00b7 If You're a Viper"
+            }
+          ]
+        },
+        {
+          "name": "v06_steve_drums",
+          "set": "set2",
+          "start_t": 190.0,
+          "end_t": 200.28,
+          "track_num": 1,
+          "track_title": "If You're a Viper",
+          "shots": [
+            {
+              "start_t": 190.0,
+              "end_t": 200.28,
+              "yaw0": 0.0,
+              "pitch0": 0.0,
+              "roll0": 0.0,
+              "fov0": 70.0,
+              "yaw1": 0.0,
+              "pitch1": 0.0,
+              "roll1": 0.0,
+              "fov1": 70.0,
+              "easing": "smoothstep",
+              "look": "bw_silver",
+              "transition_in": "cut",
+              "transition_dur": 0.0,
+              "gutter_px": 10,
+              "gutter_color": [
+                224,
+                159,
+                62
+              ],
+              "panels": [
+                {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "w": 0.65,
+                  "h": 1.0,
+                  "yaw0": -124.0,
+                  "pitch0": -2.0,
+                  "roll0": 0.0,
+                  "fov0": 41.22,
+                  "yaw1": -124.0,
+                  "pitch1": -2.0,
+                  "roll1": 0.0,
+                  "fov1": 35.22,
+                  "look": "bw_silver"
+                },
+                {
+                  "x": 0.65,
+                  "y": 0.0,
+                  "w": 0.35,
+                  "h": 0.5,
+                  "yaw0": -157.0,
+                  "pitch0": 2.0,
+                  "roll0": 0.0,
+                  "fov0": 31.68,
+                  "yaw1": -150.0,
+                  "pitch1": 2.0,
+                  "roll1": 0.0,
+                  "fov1": 31.68,
+                  "look": "kodachrome_70s"
+                },
+                {
+                  "x": 0.65,
+                  "y": 0.5,
+                  "w": 0.35,
+                  "h": 0.5,
+                  "yaw0": 122.0,
+                  "pitch0": -3.0,
+                  "roll0": 0.0,
+                  "fov0": 69.26,
+                  "yaw1": 122.0,
+                  "pitch1": -3.0,
+                  "roll1": 0.0,
+                  "fov1": 74.76,
+                  "look": "sepia_rodeo"
+                }
+              ]
+            }
+          ],
+          "overlays": []
+        },
+        {
+          "name": "v07_steve_drums",
+          "set": "set2",
+          "start_t": 286.0,
+          "end_t": 296.28,
+          "track_num": 1,
+          "track_title": "If You're a Viper",
+          "shots": [
+            {
+              "start_t": 286.0,
+              "end_t": 296.28,
+              "yaw0": -124.0,
+              "pitch0": -2.0,
+              "roll0": 0.0,
+              "fov0": 46.0,
+              "yaw1": -124.0,
+              "pitch1": -2.0,
+              "roll1": 0.0,
+              "fov1": 40.5,
+              "easing": "smoothstep",
+              "look": "bw_silver",
+              "transition_in": "cut",
+              "transition_dur": 0.0
+            }
+          ],
+          "overlays": [
+            {
+              "type": "musician_callout",
+              "position": "bottom_left",
+              "start_t": 286.6,
+              "end_t": 290.4,
+              "fade_in": 0.35,
+              "fade_out": 0.5,
+              "name": "Steve",
+              "role": "Drums, Guitar & Vocals \u00b7 If You're a Viper"
+            }
+          ]
+        },
+        {
+          "name": "v08_audience_wide",
+          "set": "set2",
+          "start_t": 2245.0,
+          "end_t": 2255.28,
+          "track_num": 8,
+          "track_title": "Shake That Thing",
+          "shots": [
+            {
+              "start_t": 2245.0,
+              "end_t": 2255.28,
+              "yaw0": 0.0,
+              "pitch0": 0.0,
+              "roll0": 0.0,
+              "fov0": 70.0,
+              "yaw1": 0.0,
+              "pitch1": 0.0,
+              "roll1": 0.0,
+              "fov1": 70.0,
+              "easing": "smoothstep",
+              "look": "last_waltz_tungsten",
+              "transition_in": "cut",
+              "transition_dur": 0.0,
+              "gutter_px": 10,
+              "gutter_color": [
+                224,
+                159,
+                62
+              ],
+              "panels": [
+                {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "w": 0.65,
+                  "h": 1.0,
+                  "yaw0": 122.0,
+                  "pitch0": -3.0,
+                  "roll0": 0.0,
+                  "fov0": 83.46,
+                  "yaw1": 122.0,
+                  "pitch1": -3.0,
+                  "roll1": 0.0,
+                  "fov1": 77.46,
+                  "look": "last_waltz_tungsten"
+                },
+                {
+                  "x": 0.65,
+                  "y": 0.0,
+                  "w": 0.35,
+                  "h": 0.5,
+                  "yaw0": -127.5,
+                  "pitch0": -2.0,
+                  "roll0": 0.0,
+                  "fov0": 31.68,
+                  "yaw1": -120.5,
+                  "pitch1": -2.0,
+                  "roll1": 0.0,
+                  "fov1": 31.68,
+                  "look": "kodachrome_70s"
+                },
+                {
+                  "x": 0.65,
+                  "y": 0.5,
+                  "w": 0.35,
+                  "h": 0.5,
+                  "yaw0": 122.0,
+                  "pitch0": -3.0,
+                  "roll0": 0.0,
+                  "fov0": 69.26,
+                  "yaw1": 122.0,
+                  "pitch1": -3.0,
+                  "roll1": 0.0,
+                  "fov1": 74.76,
+                  "look": "sepia_rodeo"
+                }
+              ]
+            }
+          ],
+          "overlays": []
+        },
+        {
+          "name": "v09_wide_stage",
+          "set": "set2",
+          "start_t": 3483.0,
+          "end_t": 3493.28,
+          "track_num": 13,
+          "track_title": "7 Months, 39 Days",
+          "shots": [
+            {
+              "start_t": 3483.0,
+              "end_t": 3493.28,
+              "yaw0": -131.0,
+              "pitch0": -2.0,
+              "roll0": 0.0,
+              "fov0": 110.0,
+              "yaw1": -131.0,
+              "pitch1": -2.0,
+              "roll1": 0.0,
+              "fov1": 104.5,
+              "easing": "smoothstep",
+              "look": "last_waltz_tungsten",
+              "transition_in": "cut",
+              "transition_dur": 0.0
+            }
+          ],
+          "overlays": []
+        }
+      ]
+    },
+    "120": {
+      "target_sec": 120,
+      "fade_d": 0.9,
+      "credits_dur": 5.5,
+      "credits_fade": 1.2,
+      "vignettes": [
+        {
+          "name": "v01_alex_bass",
+          "set": "set1",
+          "start_t": 161.0,
+          "end_t": 172.34,
+          "track_num": 1,
+          "track_title": "Jungle Lullaby",
+          "shots": [
+            {
+              "start_t": 161.0,
+              "end_t": 172.34,
+              "yaw0": -126.5,
+              "pitch0": -2.0,
+              "roll0": 0.0,
+              "fov0": 108.0,
+              "yaw1": -121.5,
+              "pitch1": -2.0,
+              "roll1": 0.0,
+              "fov1": 103.5,
+              "easing": "smoothstep",
+              "look": "last_waltz_tungsten",
+              "transition_in": "cut",
+              "transition_dur": 0.0
+            }
+          ],
+          "overlays": [
+            {
+              "type": "reel_title_slate",
+              "style": "last_waltz",
+              "start_t": 161.6,
+              "end_t": 166.5,
+              "fade_in": 0.5,
+              "fade_out": 0.7,
+              "title": "The Big River All Stars",
+              "subtitle": "LIVE AT THE DANGAR ISLAND BOWLO \u00b7 13TH DECEMBER 2026"
+            }
+          ]
+        },
+        {
+          "name": "v02_james_guitar",
+          "set": "set1",
+          "start_t": 197.0,
+          "end_t": 208.34,
+          "track_num": 1,
+          "track_title": "Jungle Lullaby",
+          "shots": [
+            {
+              "start_t": 197.0,
+              "end_t": 208.34,
+              "yaw0": -171.0,
+              "pitch0": -6.0,
+              "roll0": 0.0,
+              "fov0": 44.0,
+              "yaw1": -171.0,
+              "pitch1": -6.0,
+              "roll1": 0.0,
+              "fov1": 38.5,
+              "easing": "smoothstep",
+              "look": "bw_silver",
+              "transition_in": "cut",
+              "transition_dur": 0.0
+            }
+          ],
+          "overlays": [
+            {
+              "type": "musician_callout",
+              "position": "bottom_left",
+              "start_t": 197.6,
+              "end_t": 201.2,
+              "fade_in": 0.35,
+              "fade_out": 0.5,
+              "name": "James",
+              "role": "Guitar & Lead Vocal"
+            }
+          ]
+        },
+        {
+          "name": "v03_steve_drums",
+          "set": "set1",
+          "start_t": 305.0,
+          "end_t": 316.34,
+          "track_num": 1,
+          "track_title": "Jungle Lullaby",
+          "shots": [
+            {
+              "start_t": 305.0,
+              "end_t": 316.34,
+              "yaw0": 0.0,
+              "pitch0": 0.0,
+              "roll0": 0.0,
+              "fov0": 70.0,
+              "yaw1": 0.0,
+              "pitch1": 0.0,
+              "roll1": 0.0,
+              "fov1": 70.0,
+              "easing": "smoothstep",
+              "look": "kodachrome_70s",
+              "transition_in": "cut",
+              "transition_dur": 0.0,
+              "gutter_px": 10,
+              "gutter_color": [
+                242,
+                232,
+                212
+              ],
+              "panels": [
+                {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "w": 0.3333,
+                  "h": 1.0,
+                  "yaw0": -117.0,
+                  "pitch0": -2.0,
+                  "roll0": 0.0,
+                  "fov0": 35.62,
+                  "yaw1": -117.0,
+                  "pitch1": -2.0,
+                  "roll1": 0.0,
+                  "fov1": 29.62,
+                  "look": "kodachrome_70s"
+                },
+                {
+                  "x": 0.3333,
+                  "y": 0.0,
+                  "w": 0.3334,
+                  "h": 1.0,
+                  "yaw0": -146.5,
+                  "pitch0": 2.0,
+                  "roll0": 0.0,
+                  "fov0": 34.04,
+                  "yaw1": -146.5,
+                  "pitch1": 2.0,
+                  "roll1": 0.0,
+                  "fov1": 34.04,
+                  "look": "bw_silver"
+                },
+                {
+                  "x": 0.6667,
+                  "y": 0.0,
+                  "w": 0.3333,
+                  "h": 1.0,
+                  "yaw0": 122.0,
+                  "pitch0": -3.0,
+                  "roll0": 0.0,
+                  "fov0": 72.94,
+                  "yaw1": 122.0,
+                  "pitch1": -3.0,
+                  "roll1": 0.0,
+                  "fov1": 78.44,
+                  "look": "warm_vintage"
+                }
+              ]
+            }
+          ],
+          "overlays": []
+        },
+        {
+          "name": "v04_james_guitar",
+          "set": "set1",
+          "start_t": 1363.0,
+          "end_t": 1374.34,
+          "track_num": 5,
+          "track_title": "Tulsa (Dangar Island Version)",
+          "shots": [
+            {
+              "start_t": 1363.0,
+              "end_t": 1374.34,
+              "yaw0": -171.0,
+              "pitch0": -6.0,
+              "roll0": 0.0,
+              "fov0": 44.0,
+              "yaw1": -171.0,
+              "pitch1": -6.0,
+              "roll1": 0.0,
+              "fov1": 38.5,
+              "easing": "smoothstep",
+              "look": "technicolor_swing",
+              "transition_in": "cut",
+              "transition_dur": 0.0
+            }
+          ],
+          "overlays": [
+            {
+              "type": "musician_callout",
+              "position": "bottom_left",
+              "start_t": 1363.6,
+              "end_t": 1367.2,
+              "fade_in": 0.35,
+              "fade_out": 0.5,
+              "name": "James",
+              "role": "Guitar & Lead Vocal"
+            }
+          ]
+        },
+        {
+          "name": "v05_steve_drums",
+          "set": "set1",
+          "start_t": 2443.0,
+          "end_t": 2454.34,
+          "track_num": 9,
+          "track_title": "Miller, Jack & Mad Dog",
+          "shots": [
+            {
+              "start_t": 2443.0,
+              "end_t": 2454.34,
+              "yaw0": -117.0,
+              "pitch0": -2.0,
+              "roll0": 0.0,
+              "fov0": 48.0,
+              "yaw1": -117.0,
+              "pitch1": -2.0,
+              "roll1": 0.0,
+              "fov1": 42.5,
+              "easing": "smoothstep",
+              "look": "last_waltz_tungsten",
+              "transition_in": "cut",
+              "transition_dur": 0.0
+            }
+          ],
+          "overlays": []
+        },
+        {
+          "name": "v06_alex_bass",
+          "set": "set1",
+          "start_t": 3026.0,
+          "end_t": 3037.34,
+          "track_num": 12,
+          "track_title": "Less Honkin' More Tonkin'",
+          "shots": [
+            {
+              "start_t": 3026.0,
+              "end_t": 3037.34,
+              "yaw0": 0.0,
+              "pitch0": 0.0,
+              "roll0": 0.0,
+              "fov0": 70.0,
+              "yaw1": 0.0,
+              "pitch1": 0.0,
+              "roll1": 0.0,
+              "fov1": 70.0,
+              "easing": "smoothstep",
+              "look": "kodachrome_70s",
+              "transition_in": "cut",
+              "transition_dur": 0.0,
+              "gutter_px": 10,
+              "gutter_color": [
+                242,
+                232,
+                212
+              ],
+              "panels": [
+                {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "w": 0.3333,
+                  "h": 1.0,
+                  "yaw0": -146.5,
+                  "pitch0": 2.0,
+                  "roll0": 0.0,
+                  "fov0": 35.62,
+                  "yaw1": -146.5,
+                  "pitch1": 2.0,
+                  "roll1": 0.0,
+                  "fov1": 29.62,
+                  "look": "kodachrome_70s"
+                },
+                {
+                  "x": 0.3333,
+                  "y": 0.0,
+                  "w": 0.3334,
+                  "h": 1.0,
+                  "yaw0": -117.0,
+                  "pitch0": -2.0,
+                  "roll0": 0.0,
+                  "fov0": 34.04,
+                  "yaw1": -117.0,
+                  "pitch1": -2.0,
+                  "roll1": 0.0,
+                  "fov1": 34.04,
+                  "look": "bw_silver"
+                },
+                {
+                  "x": 0.6667,
+                  "y": 0.0,
+                  "w": 0.3333,
+                  "h": 1.0,
+                  "yaw0": 122.0,
+                  "pitch0": -3.0,
+                  "roll0": 0.0,
+                  "fov0": 72.94,
+                  "yaw1": 122.0,
+                  "pitch1": -3.0,
+                  "roll1": 0.0,
+                  "fov1": 78.44,
+                  "look": "warm_vintage"
+                }
+              ]
+            }
+          ],
+          "overlays": []
+        },
+        {
+          "name": "v07_pete_keys",
+          "set": "set1",
+          "start_t": 3086.0,
+          "end_t": 3097.34,
+          "track_num": 12,
+          "track_title": "Less Honkin' More Tonkin'",
+          "shots": [
+            {
+              "start_t": 3086.0,
+              "end_t": 3097.34,
+              "yaw0": -81.0,
+              "pitch0": -2.0,
+              "roll0": 0.0,
+              "fov0": 46.0,
+              "yaw1": -81.0,
+              "pitch1": -2.0,
+              "roll1": 0.0,
+              "fov1": 40.5,
+              "easing": "smoothstep",
+              "look": "last_waltz_tungsten",
+              "transition_in": "cut",
+              "transition_dur": 0.0
+            }
+          ],
+          "overlays": [
+            {
+              "type": "musician_callout",
+              "position": "bottom_left",
+              "start_t": 3086.6,
+              "end_t": 3090.2,
+              "fade_in": 0.35,
+              "fade_out": 0.5,
+              "name": "Pete",
+              "role": "Keys & Vocals"
+            }
+          ]
+        },
+        {
+          "name": "v08_wide_stage",
+          "set": "set1",
+          "start_t": 3429.5,
+          "end_t": 3440.84,
+          "track_num": 13,
+          "track_title": "Cold, Cold Heart",
+          "shots": [
+            {
+              "start_t": 3429.5,
+              "end_t": 3440.84,
+              "yaw0": -124.0,
+              "pitch0": -2.0,
+              "roll0": 0.0,
+              "fov0": 108.0,
+              "yaw1": -124.0,
+              "pitch1": -2.0,
+              "roll1": 0.0,
+              "fov1": 102.5,
+              "easing": "smoothstep",
+              "look": "technicolor_swing",
+              "transition_in": "cut",
+              "transition_dur": 0.0
+            }
+          ],
+          "overlays": []
+        },
+        {
+          "name": "v09_james_guitar",
+          "set": "set2",
+          "start_t": 214.0,
+          "end_t": 225.34,
+          "track_num": 1,
+          "track_title": "If You're a Viper",
+          "shots": [
+            {
+              "start_t": 214.0,
+              "end_t": 225.34,
+              "yaw0": 0.0,
+              "pitch0": 0.0,
+              "roll0": 0.0,
+              "fov0": 70.0,
+              "yaw1": 0.0,
+              "pitch1": 0.0,
+              "roll1": 0.0,
+              "fov1": 70.0,
+              "easing": "smoothstep",
+              "look": "kodachrome_70s",
+              "transition_in": "cut",
+              "transition_dur": 0.0,
+              "gutter_px": 10,
+              "gutter_color": [
+                242,
+                232,
+                212
+              ],
+              "panels": [
+                {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "w": 0.3333,
+                  "h": 1.0,
+                  "yaw0": -176.0,
+                  "pitch0": -5.0,
+                  "roll0": 0.0,
+                  "fov0": 34.18,
+                  "yaw1": -176.0,
+                  "pitch1": -5.0,
+                  "roll1": 0.0,
+                  "fov1": 28.18,
+                  "look": "kodachrome_70s"
+                },
+                {
+                  "x": 0.3333,
+                  "y": 0.0,
+                  "w": 0.3334,
+                  "h": 1.0,
+                  "yaw0": -124.0,
+                  "pitch0": -2.0,
+                  "roll0": 0.0,
+                  "fov0": 32.56,
+                  "yaw1": -124.0,
+                  "pitch1": -2.0,
+                  "roll1": 0.0,
+                  "fov1": 32.56,
+                  "look": "bw_silver"
+                },
+                {
+                  "x": 0.6667,
+                  "y": 0.0,
+                  "w": 0.3333,
+                  "h": 1.0,
+                  "yaw0": 122.0,
+                  "pitch0": -3.0,
+                  "roll0": 0.0,
+                  "fov0": 72.94,
+                  "yaw1": 122.0,
+                  "pitch1": -3.0,
+                  "roll1": 0.0,
+                  "fov1": 78.44,
+                  "look": "warm_vintage"
+                }
+              ]
+            }
+          ],
+          "overlays": []
+        },
+        {
+          "name": "v10_steve_drums",
+          "set": "set2",
+          "start_t": 250.0,
+          "end_t": 261.34,
+          "track_num": 1,
+          "track_title": "If You're a Viper",
+          "shots": [
+            {
+              "start_t": 250.0,
+              "end_t": 261.34,
+              "yaw0": 0.0,
+              "pitch0": 0.0,
+              "roll0": 0.0,
+              "fov0": 70.0,
+              "yaw1": 0.0,
+              "pitch1": 0.0,
+              "roll1": 0.0,
+              "fov1": 70.0,
+              "easing": "smoothstep",
+              "look": "kodachrome_70s",
+              "transition_in": "cut",
+              "transition_dur": 0.0,
+              "gutter_px": 8,
+              "gutter_color": [
+                242,
+                232,
+                212
+              ],
+              "panels": [
+                {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "w": 0.5,
+                  "h": 0.5,
+                  "yaw0": -176.0,
+                  "pitch0": -5.0,
+                  "roll0": 0.0,
+                  "fov0": 37.7,
+                  "yaw1": -176.0,
+                  "pitch1": -5.0,
+                  "roll1": 0.0,
+                  "fov1": 31.7,
+                  "look": "kodachrome_70s"
+                },
+                {
+                  "x": 0.5,
+                  "y": 0.0,
+                  "w": 0.5,
+                  "h": 0.5,
+                  "yaw0": -84.5,
+                  "pitch0": -2.0,
+                  "roll0": 0.0,
+                  "fov0": 35.2,
+                  "yaw1": -91.5,
+                  "pitch1": -2.0,
+                  "roll1": 0.0,
+                  "fov1": 35.2,
+                  "look": "honkytonk_neon"
+                },
+                {
+                  "x": 0.0,
+                  "y": 0.5,
+                  "w": 0.5,
+                  "h": 0.5,
+                  "yaw0": -157.0,
+                  "pitch0": 2.0,
+                  "roll0": 0.0,
+                  "fov0": 35.2,
+                  "yaw1": -150.0,
+                  "pitch1": 2.0,
+                  "roll1": 0.0,
+                  "fov1": 35.2,
+                  "look": "bw_silver"
+                },
+                {
+                  "x": 0.5,
+                  "y": 0.5,
+                  "w": 0.5,
+                  "h": 0.5,
+                  "yaw0": -124.0,
+                  "pitch0": -2.0,
+                  "roll0": 0.0,
+                  "fov0": 32.7,
+                  "yaw1": -124.0,
+                  "pitch1": -2.0,
+                  "roll1": 0.0,
+                  "fov1": 38.2,
+                  "look": "technicolor_swing"
+                }
+              ]
+            }
+          ],
+          "overlays": [
+            {
+              "type": "reel_title_slate",
+              "style": "neon_marquee",
+              "start_t": 250.5,
+              "end_t": 254.8,
+              "fade_in": 0.35,
+              "fade_out": 0.5,
+              "title": "THE BIG RIVER ALL STARS",
+              "subtitle": "STEVE \u00b7 PETE \u00b7 ALEX \u00b7 JAMES"
+            }
+          ]
+        },
+        {
+          "name": "v11_audience_wide",
+          "set": "set2",
+          "start_t": 687.0,
+          "end_t": 698.34,
+          "track_num": 3,
+          "track_title": "Up on Cripple Creek",
+          "shots": [
+            {
+              "start_t": 687.0,
+              "end_t": 698.34,
+              "yaw0": 0.0,
+              "pitch0": 0.0,
+              "roll0": 0.0,
+              "fov0": 70.0,
+              "yaw1": 0.0,
+              "pitch1": 0.0,
+              "roll1": 0.0,
+              "fov1": 70.0,
+              "easing": "smoothstep",
+              "look": "kodachrome_70s",
+              "transition_in": "cut",
+              "transition_dur": 0.0,
+              "gutter_px": 8,
+              "gutter_color": [
+                242,
+                232,
+                212
+              ],
+              "panels": [
+                {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "w": 0.5,
+                  "h": 0.5,
+                  "yaw0": -176.0,
+                  "pitch0": -5.0,
+                  "roll0": 0.0,
+                  "fov0": 37.7,
+                  "yaw1": -176.0,
+                  "pitch1": -5.0,
+                  "roll1": 0.0,
+                  "fov1": 31.7,
+                  "look": "kodachrome_70s"
+                },
+                {
+                  "x": 0.5,
+                  "y": 0.0,
+                  "w": 0.5,
+                  "h": 0.5,
+                  "yaw0": -84.5,
+                  "pitch0": -2.0,
+                  "roll0": 0.0,
+                  "fov0": 35.2,
+                  "yaw1": -91.5,
+                  "pitch1": -2.0,
+                  "roll1": 0.0,
+                  "fov1": 35.2,
+                  "look": "honkytonk_neon"
+                },
+                {
+                  "x": 0.0,
+                  "y": 0.5,
+                  "w": 0.5,
+                  "h": 0.5,
+                  "yaw0": -157.0,
+                  "pitch0": 2.0,
+                  "roll0": 0.0,
+                  "fov0": 35.2,
+                  "yaw1": -150.0,
+                  "pitch1": 2.0,
+                  "roll1": 0.0,
+                  "fov1": 35.2,
+                  "look": "bw_silver"
+                },
+                {
+                  "x": 0.5,
+                  "y": 0.5,
+                  "w": 0.5,
+                  "h": 0.5,
+                  "yaw0": -124.0,
+                  "pitch0": -2.0,
+                  "roll0": 0.0,
+                  "fov0": 32.7,
+                  "yaw1": -124.0,
+                  "pitch1": -2.0,
+                  "roll1": 0.0,
+                  "fov1": 38.2,
+                  "look": "technicolor_swing"
+                }
+              ]
+            }
+          ],
+          "overlays": [
+            {
+              "type": "reel_title_slate",
+              "style": "neon_marquee",
+              "start_t": 687.5,
+              "end_t": 691.8,
+              "fade_in": 0.35,
+              "fade_out": 0.5,
+              "title": "THE BIG RIVER ALL STARS",
+              "subtitle": "STEVE \u00b7 PETE \u00b7 ALEX \u00b7 JAMES"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

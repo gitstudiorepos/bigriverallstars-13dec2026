@@ -71,15 +71,15 @@ transcription:
 
 setlist_hints:
   set1:
-    - {start: 41.0, end: 450.5, title: "Set 1 · Tune 1"}
-    - {start: 526.0, end: 670.0, title: "Set 1 · Tune 2 (Johnny Burnette)"}
+    - {start: 123.0, end: 450.5, title: "Jungle Lullaby"}
+    - {start: 526.0, end: 670.0, title: "Lonesome Train"}
     - {start: 711.0, end: 973.0, title: "Lost Highway"}
     - {start: 1000.0, end: 1261.0, title: "Whiskey River"}
     - {start: 1325.0, end: 1553.0, title: "Tulsa (Dangar Island Version)"}
     - {start: 1597.0, end: 1777.0, title: "Shotgun Boogie"}
     - {start: 1817.0, end: 2045.0, title: "Ophelia"}
     - {start: 2074.0, end: 2302.0, title: "Hound Dog"}
-    - {start: 2345.0, end: 2465.0, title: "Set 1 · Tune 9"}
+    - {start: 2345.0, end: 2465.0, title: "Miller, Jack & Mad Dog"}
     - {start: 2522.0, end: 2730.0, title: "The Shape I'm In"}
     - {start: 2807.0, end: 2985.0, title: "Lovesick Blues"}
     - {start: 3012.0, end: 3180.0, title: "Less Honkin' More Tonkin'"}
@@ -87,17 +87,17 @@ setlist_hints:
   set2:
     - {start: 80.0, end: 338.0, title: "If You're a Viper"}
     - {start: 346.0, end: 503.0, title: "The Night Rider"}
-    - {start: 529.0, end: 835.0, title: "Set 2 · Tune 3"}
+    - {start: 529.0, end: 835.0, title: "Up on Cripple Creek"}
     - {start: 883.0, end: 1132.5, title: "Jockey Full of Bourbon"}
-    - {start: 1187.5, end: 1367.5, title: "Set 2 · Tune 5 (Late 40s Honky Tonk)"}
-    - {start: 1415.0, end: 1679.0, title: "Set 2 · Tune 6 (Pete on Piano)"}
-    - {start: 1780.5, end: 2031.0, title: "Set 2 · Tune 7 (Special Guest)"}
-    - {start: 2087.0, end: 2329.5, title: "Set 2 · Tune 8 (with Christian)"}
+    - {start: 1187.5, end: 1367.5, title: "Pistol Packin' Mama"}
+    - {start: 1415.0, end: 1679.0, title: "Such a Night"}
+    - {start: 1780.5, end: 2031.0, title: "Show Me the Way to Go Home"}
+    - {start: 2087.0, end: 2329.5, title: "Shake That Thing"}
     - {start: 2387.0, end: 2718.5, title: "Thunderstorms and Neon Signs"}
     - {start: 2733.0, end: 2897.5, title: "Hey, Good Lookin'"}
-    - {start: 2915.5, end: 3073.0, title: "Set 2 · Tune 11"}
-    - {start: 3148.5, end: 3323.0, title: "Set 2 · Tune 12 (Porful)"}
-    - {start: 3361.0, end: 3530.0, title: "Set 2 · Tune 13 (Hank Williams III)"}
+    - {start: 2915.5, end: 3073.0, title: "Have Yourself a Merry Little Christmas"}
+    - {start: 3148.5, end: 3323.0, title: "Poor Fool"}
+    - {start: 3361.0, end: 3530.0, title: "7 Months, 39 Days"}
     - {start: 3611.0, end: 3825.0, title: "One More Night in Brooklyn"}
     - {start: 3847.0, end: 4070.0, title: "Harlem River Blues (Dangar Island Version)"}
 
