@@ -1,15 +1,15 @@
 {
   "repo": "/Users/peter/silenus/autoTube/BigRiverAllStars13Dec26",
-  "generated_at": "2026-12-14T21:39:01+1100",
-  "expected_count": 31,
-  "verified_count": 31,
+  "generated_at": "2026-12-14T22:37:40+1100",
+  "expected_count": 37,
+  "verified_count": 37,
   "decode_checked_count": 14,
   "decode_passed_count": 14,
-  "total_input_bytes": 10195121299,
-  "total_output_bytes": 1232656444,
-  "total_input_gb": 10.195,
-  "total_output_gb": 1.233,
-  "compression_ratio": 8.27,
+  "total_input_bytes": 15637188440,
+  "total_output_bytes": 1869838360,
+  "total_input_gb": 15.637,
+  "total_output_gb": 1.87,
+  "compression_ratio": 8.36,
   "by_kind": {
     "highlight": {
       "count": 4,
@@ -22,9 +22,9 @@
       "dst_gb": 0.177
     },
     "track": {
-      "count": 7,
-      "src_gb": 7.85,
-      "dst_gb": 0.894
+      "count": 13,
+      "src_gb": 13.291,
+      "dst_gb": 1.53
     }
   },
   "ALL_PASSED": true,
@@ -33,98 +33,98 @@
       "file": "concert_edit/deliverables/web_1080p/The_Big_River_All_Stars_Dangar_Island_Bowlo_13Dec2026_Highlight_120s_1080p_web.mp4",
       "returncode": 0,
       "stderr": "",
-      "elapsed_sec": 1.88,
+      "elapsed_sec": 1.46,
       "passed": true
     },
     {
       "file": "concert_edit/deliverables/web_1080p/The_Big_River_All_Stars_Dangar_Island_Bowlo_13Dec2026_Highlight_30s_1080p_web.mp4",
       "returncode": 0,
       "stderr": "",
-      "elapsed_sec": 0.39,
+      "elapsed_sec": 0.35,
       "passed": true
     },
     {
       "file": "concert_edit/deliverables/web_1080p/The_Big_River_All_Stars_Dangar_Island_Bowlo_13Dec2026_Highlight_60s_1080p_web.mp4",
       "returncode": 0,
       "stderr": "",
-      "elapsed_sec": 0.92,
+      "elapsed_sec": 0.75,
       "passed": true
     },
     {
       "file": "concert_edit/deliverables/web_1080p/The_Big_River_All_Stars_Dangar_Island_Bowlo_13Dec2026_Highlight_90s_1080p_web.mp4",
       "returncode": 0,
       "stderr": "",
-      "elapsed_sec": 1.28,
+      "elapsed_sec": 1.05,
       "passed": true
     },
     {
       "file": "concert_edit/deliverables/web_1080p/shorts/07_james_guitar_lead_vocal_set2_481_web.mp4",
       "returncode": 0,
       "stderr": "",
-      "elapsed_sec": 0.3,
+      "elapsed_sec": 0.23,
       "passed": true
     },
     {
       "file": "concert_edit/deliverables/web_1080p/shorts/09_applause_set2_1631_web.mp4",
       "returncode": 0,
       "stderr": "",
-      "elapsed_sec": 0.27,
+      "elapsed_sec": 0.22,
       "passed": true
     },
     {
       "file": "concert_edit/deliverables/web_1080p/shorts/11_steve_drums_guitar_vocals_set2_2135_web.mp4",
       "returncode": 0,
       "stderr": "",
-      "elapsed_sec": 0.28,
+      "elapsed_sec": 0.21,
       "passed": true
     },
     {
       "file": "concert_edit/deliverables/web_1080p/shorts/12_steve_drums_guitar_vocals_set2_2696_web.mp4",
       "returncode": 0,
       "stderr": "",
-      "elapsed_sec": 0.31,
+      "elapsed_sec": 0.25,
       "passed": true
     },
     {
       "file": "concert_edit/deliverables/web_1080p/shorts/18_pete_keys_vocals_set2_3176_web.mp4",
       "returncode": 0,
       "stderr": "",
-      "elapsed_sec": 0.28,
-      "passed": true
-    },
-    {
-      "file": "concert_edit/deliverables/web_1080p/tracks/02_Set1_Lonesome_Train_1080p_web.mp4",
-      "returncode": 0,
-      "stderr": "",
-      "elapsed_sec": 2.38,
-      "passed": true
-    },
-    {
-      "file": "concert_edit/deliverables/web_1080p/tracks/03_Set1_Lost_Highway_1080p_web.mp4",
-      "returncode": 0,
-      "stderr": "",
-      "elapsed_sec": 4.05,
+      "elapsed_sec": 0.21,
       "passed": true
     },
     {
       "file": "concert_edit/deliverables/web_1080p/tracks/04_Set1_Whiskey_River_1080p_web.mp4",
       "returncode": 0,
       "stderr": "",
-      "elapsed_sec": 4.19,
+      "elapsed_sec": 3.25,
       "passed": true
     },
     {
-      "file": "concert_edit/deliverables/web_1080p/tracks/05_Set1_Tulsa_Dangar_Island_Version_1080p_web.mp4",
+      "file": "concert_edit/deliverables/web_1080p/tracks/08_Set1_Hound_Dog_1080p_web.mp4",
       "returncode": 0,
       "stderr": "",
-      "elapsed_sec": 3.81,
+      "elapsed_sec": 2.79,
       "passed": true
     },
     {
-      "file": "concert_edit/deliverables/web_1080p/tracks/06_Set1_Shotgun_Boogie_1080p_web.mp4",
+      "file": "concert_edit/deliverables/web_1080p/tracks/09_Set1_Miller_Jack_Mad_Dog_1080p_web.mp4",
       "returncode": 0,
       "stderr": "",
-      "elapsed_sec": 2.91,
+      "elapsed_sec": 1.64,
+      "passed": true
+    },
+    {
+      "file": "concert_edit/deliverables/web_1080p/tracks/12_Set1_Less_Honkin_More_Tonkin_1080p_web.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "elapsed_sec": 2.12,
+      "passed": true
+    },
+    {
+      "file": "concert_edit/deliverables/web_1080p/tracks/13_Set1_Cold_Cold_Heart_1080p_web.mp4",
+      "returncode": 0,
+      "stderr": "",
+      "elapsed_sec": 2.55,
       "passed": true
     }
   ],
@@ -1098,6 +1098,198 @@
       "duration_sec": 249.0,
       "duration_diff_sec": 0.0,
       "bitrate_mbps": 4.12,
+      "resolution": "1920x1080",
+      "chapters_src": 0,
+      "chapters_dst": 0,
+      "atoms": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ],
+      "checks": {
+        "codec_h264": true,
+        "tag_avc1": true,
+        "pix_fmt_yuv420p": true,
+        "resolution_ok": true,
+        "audio_aac": true,
+        "audio_48k": true,
+        "audio_stereo": true,
+        "duration_within_0_5s": true,
+        "faststart": true,
+        "chapters_match": true
+      },
+      "passed": true
+    },
+    {
+      "source": "concert_edit/deliverables/tracks/08_Set1_Hound_Dog.mp4",
+      "output": "concert_edit/deliverables/web_1080p/tracks/08_Set1_Hound_Dog_1080p_web.mp4",
+      "kind": "track",
+      "src_bytes": 1098975653,
+      "dst_bytes": 128005735,
+      "duration_sec": 249.0,
+      "duration_diff_sec": 0.0,
+      "bitrate_mbps": 4.11,
+      "resolution": "1920x1080",
+      "chapters_src": 0,
+      "chapters_dst": 0,
+      "atoms": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ],
+      "checks": {
+        "codec_h264": true,
+        "tag_avc1": true,
+        "pix_fmt_yuv420p": true,
+        "resolution_ok": true,
+        "audio_aac": true,
+        "audio_48k": true,
+        "audio_stereo": true,
+        "duration_within_0_5s": true,
+        "faststart": true,
+        "chapters_match": true
+      },
+      "passed": true
+    },
+    {
+      "source": "concert_edit/deliverables/tracks/09_Set1_Miller_Jack_Mad_Dog.mp4",
+      "output": "concert_edit/deliverables/web_1080p/tracks/09_Set1_Miller_Jack_Mad_Dog_1080p_web.mp4",
+      "kind": "track",
+      "src_bytes": 622266337,
+      "dst_bytes": 76666092,
+      "duration_sec": 141.0,
+      "duration_diff_sec": 0.0,
+      "bitrate_mbps": 4.35,
+      "resolution": "1920x1080",
+      "chapters_src": 0,
+      "chapters_dst": 0,
+      "atoms": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ],
+      "checks": {
+        "codec_h264": true,
+        "tag_avc1": true,
+        "pix_fmt_yuv420p": true,
+        "resolution_ok": true,
+        "audio_aac": true,
+        "audio_48k": true,
+        "audio_stereo": true,
+        "duration_within_0_5s": true,
+        "faststart": true,
+        "chapters_match": true
+      },
+      "passed": true
+    },
+    {
+      "source": "concert_edit/deliverables/tracks/10_Set1_The_Shape_Im_In.mp4",
+      "output": "concert_edit/deliverables/web_1080p/tracks/10_Set1_The_Shape_Im_In_1080p_web.mp4",
+      "kind": "track",
+      "src_bytes": 1011148410,
+      "dst_bytes": 111453318,
+      "duration_sec": 229.0,
+      "duration_diff_sec": 0.0,
+      "bitrate_mbps": 3.89,
+      "resolution": "1920x1080",
+      "chapters_src": 0,
+      "chapters_dst": 0,
+      "atoms": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ],
+      "checks": {
+        "codec_h264": true,
+        "tag_avc1": true,
+        "pix_fmt_yuv420p": true,
+        "resolution_ok": true,
+        "audio_aac": true,
+        "audio_48k": true,
+        "audio_stereo": true,
+        "duration_within_0_5s": true,
+        "faststart": true,
+        "chapters_match": true
+      },
+      "passed": true
+    },
+    {
+      "source": "concert_edit/deliverables/tracks/11_Set1_Lovesick_Blues.mp4",
+      "output": "concert_edit/deliverables/web_1080p/tracks/11_Set1_Lovesick_Blues_1080p_web.mp4",
+      "kind": "track",
+      "src_bytes": 878833689,
+      "dst_bytes": 107366799,
+      "duration_sec": 199.0,
+      "duration_diff_sec": 0.0,
+      "bitrate_mbps": 4.32,
+      "resolution": "1920x1080",
+      "chapters_src": 0,
+      "chapters_dst": 0,
+      "atoms": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ],
+      "checks": {
+        "codec_h264": true,
+        "tag_avc1": true,
+        "pix_fmt_yuv420p": true,
+        "resolution_ok": true,
+        "audio_aac": true,
+        "audio_48k": true,
+        "audio_stereo": true,
+        "duration_within_0_5s": true,
+        "faststart": true,
+        "chapters_match": true
+      },
+      "passed": true
+    },
+    {
+      "source": "concert_edit/deliverables/tracks/12_Set1_Less_Honkin_More_Tonkin.mp4",
+      "output": "concert_edit/deliverables/web_1080p/tracks/12_Set1_Less_Honkin_More_Tonkin_1080p_web.mp4",
+      "kind": "track",
+      "src_bytes": 834437185,
+      "dst_bytes": 100296399,
+      "duration_sec": 189.0,
+      "duration_diff_sec": 0.0,
+      "bitrate_mbps": 4.25,
+      "resolution": "1920x1080",
+      "chapters_src": 0,
+      "chapters_dst": 0,
+      "atoms": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ],
+      "checks": {
+        "codec_h264": true,
+        "tag_avc1": true,
+        "pix_fmt_yuv420p": true,
+        "resolution_ok": true,
+        "audio_aac": true,
+        "audio_48k": true,
+        "audio_stereo": true,
+        "duration_within_0_5s": true,
+        "faststart": true,
+        "chapters_match": true
+      },
+      "passed": true
+    },
+    {
+      "source": "concert_edit/deliverables/tracks/13_Set1_Cold_Cold_Heart.mp4",
+      "output": "concert_edit/deliverables/web_1080p/tracks/13_Set1_Cold_Cold_Heart_1080p_web.mp4",
+      "kind": "track",
+      "src_bytes": 996405867,
+      "dst_bytes": 113393573,
+      "duration_sec": 225.5,
+      "duration_diff_sec": 0.0,
+      "bitrate_mbps": 4.02,
       "resolution": "1920x1080",
       "chapters_src": 0,
       "chapters_dst": 0,
